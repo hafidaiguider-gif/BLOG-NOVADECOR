@@ -1,6 +1,8 @@
-# PROMPT MAÎTRE NOVADECORUSA — V2.5
+# PROMPT MAÎTRE NOVADECORUSA — V2.6
 
 Document de référence consolidé pour la rédaction et la publication d'articles.
+
+**Mise à jour V2.6** : règle permanente sur le maillage interne, actée par Juliana et ajoutée à la section 11 (nouvelles sous-sections 11.1 et 11.2). (1) Construction en un seul passage : toute création/mise à jour d'un article en blocs Gutenberg natifs livre d'un coup la structure complète (mise en page, cadres image `wp:image` avec `src=""` et `alt`, éléments SEO Rank Math, maillage interne), sans boucle de complétion ultérieure. (2) Nouveau marqueur `LINK-PENDING`, distinct du placeholder texte `[INTERNAL LINK PLACEHOLDER — ...]` existant : pour un lien déjà rédigé (texte d'ancre naturel en place) dont la cible n'est pas (ou plus) publique, le lien est désactivé via `<!-- LINK-PENDING target="URL" -->Texte d'ancre<!-- /LINK-PENDING -->`, qui garde le texte visible sans le rendre cliquable tout en conservant l'URL cible exacte pour une réactivation sans perte. Avant tout lien interne, le statut réel de la cible est vérifié via l'API (`context=edit` si besoin) : `publish` → URL vivante directe ; `draft`/`future`/autre statut non public → `LINK-PENDING`. (3) Réactivation automatique : dès qu'un article passe en `publish` (vérifié par l'IA ou signalé par Juliana), tous les marqueurs `LINK-PENDING` pointant vers son URL, dans le Pillar et les Satellites du même cluster, sont automatiquement recherchés et remplacés par le lien vivant correspondant, sans qu'il soit nécessaire de le redemander. Les changements par rapport à la V2.5 sont signalés par [V2.6]. Cette règle est absolue et s'applique automatiquement à tout article et tout cluster sur novadecorusa.com.
 
 **Mise à jour V2.5** : arbitrages définitifs de Juliana sur les « MANDATORY SEO & RANK MATH GENERATION RULES », en remplacement des règles correspondantes plus souples des sections 9 et 12. (1) Densité du mot-clé (section 9) : aucun plancher rigide ; cible naturelle 0,6 %–1,0 % adaptée à la longueur (environ 6 à 8 occurrences pour un Pillar de 1500+ mots, 4 à 5 pour un Satellite), en remplacement du seuil « trois apparitions minimum ». (2) Titres (section 5.1/9) : le titre WordPress (H1/`post_title`) respecte toujours strictement PLAN_EDITORIAL.md, sans modification ; l'optimisation chiffre/power word ne s'applique, de façon optionnelle, qu'au Meta Title RankMath (`rank_math_title`), et seulement si cela ne dénature pas le sujet — en cas de doute, priorité absolue au titre du plan éditorial. (3) Liens externes (section 12) : exactement 1 lien sortant dofollow autorisé par article, exclusivement vers une source officielle/éducative/technique non concurrente (Wikipedia, Pantone, Sherwin-Williams, organisme officiel ou musée — jamais un blog déco concurrent), avec `target="_blank" rel="noopener"`, pour satisfaire le critère de lien externe de RankMath ; les liens d'affiliation/commerciaux restent `rel="sponsored"`, et les autres citations éditoriales non commerciales restent `rel="nofollow"` comme auparavant. (4) La méthode d'intégration WordPress en brouillon via l'API REST (section 17) reste inchangée. Les changements par rapport à la V2.4 sont signalés par [V2.5].
 
@@ -349,6 +351,25 @@ Chaque emplacement image est un vrai bloc WordPress `<!-- wp:image -->`, insér�
 [V1.3] **État actuel** À la date de rédaction de ce prompt, aucun article n'est encore publié sur novadecorusa.com : tous les liens internes seront donc des placeholders. Ce statut doit être reconfirmé par Juliana en début de chaque session (voir section 0) — dès qu'un premier article est publié, cette ligne devient obsolète et la liste des articles publiés doit être fournie à l'IA à chaque nouvelle commande.
 
 [V1.4] **Exception tant que le cluster est vide** Le minimum de « 3 liens internes vivants » pour un Satellite (section 16.3) ne s'applique qu'une fois que le cluster compte au moins 3 articles déjà publiés vers lesquels lier. Tant que ce n'est pas le cas — notamment pour les tout premiers articles d'un cluster, ou tant qu'aucun article n'est publié sur le site — tous les liens internes exigés, y compris le lien obligatoire vers le Pillar du cluster, sont fournis en placeholder, et cela ne constitue pas un échec de la checklist qualité. Cette exception ne dispense jamais de la présence des liens eux-mêmes (vivants ou en placeholder) : seul leur statut vivant/placeholder est assoupli.
+
+### 11.1 [V2.6] Construction en un seul passage
+
+Toute création ou mise à jour d'un article en blocs Gutenberg natifs (`wp:paragraph`, `wp:heading`, `wp:image`, etc.) livre d'un coup la structure complète : mise en page propre, cadres d'images (`<!-- wp:image -->` avec `src=""` et `alt` descriptif), éléments SEO Rank Math, et maillage interne — jamais un passage partiel laissant des éléments manquants pour une boucle de complétion ultérieure.
+
+### 11.2 [V2.6] Marqueur `LINK-PENDING` — lien déjà rédigé dont la cible n'est pas encore publiée
+
+Ce marqueur est distinct du placeholder texte `[INTERNAL LINK PLACEHOLDER — ...]` défini plus haut dans cette section 11 (toujours utilisé pour un lien dont le texte d'ancre n'est pas encore rédigé dans la prose). `LINK-PENDING` s'applique au cas inverse : une phrase déjà écrite, avec son texte d'ancre naturel, dont la cible existe mais n'est pas (ou plus) publique.
+
+Avant d'insérer tout lien interne, vérifier le statut réel de la cible sur WordPress (`context=edit` si nécessaire) :
+
+- Statut `publish` → insérer directement l'URL complète (`https://novadecorusa.com/...`) dans un `<a href="...">` normal autour du texte d'ancre.
+- Statut `draft`, `future` (programmé) ou tout autre statut non public → désactiver le lien avec :
+  ```
+  <!-- LINK-PENDING target="https://novadecorusa.com/CIBLE/" -->Texte d'ancre<!-- /LINK-PENDING -->
+  ```
+  Le texte d'ancre reste visible pour le lecteur, sans lien cliquable ; l'URL cible exacte reste conservée dans le commentaire pour permettre une réactivation sans perte d'information.
+
+**Réactivation automatique** : dès qu'un article passe en `publish` (vérifié par l'IA ou signalé par Juliana), rechercher automatiquement tous les marqueurs `LINK-PENDING` pointant vers son URL dans les autres articles du cluster (Pillar et Satellites) et les remplacer par le lien `<a href="...">` actif correspondant, sans qu'il soit nécessaire de le redemander à chaque fois.
 
 ## 12. Liens externes, affiliation et produits digitaux
 
