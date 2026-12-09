@@ -1,0 +1,3109 @@
+{
+  "images": [
+    {
+      "filename": "Hungry-Photographer.jpg",
+      "topic": "Hungry-Photographer",
+      "dimensions": "500x500",
+      "wp_media_id": 497,
+      "article": "",
+      "date_used": "2026-07-20T20:37:18",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-UCsJP5HfQ4w-unsplash-min-e1646842398693.jpg",
+      "topic": "brooke-lark-UCsJP5HfQ4w-unsplash-min-e1646842398693",
+      "dimensions": "1800x1200",
+      "wp_media_id": 530,
+      "article": "",
+      "date_used": "2026-07-20T20:57:48",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-UCsJP5HfQ4w-unsplash-min-e1646405681126-edited.jpg",
+      "topic": "brooke-lark-UCsJP5HfQ4w-unsplash-min-e1646405681126-edited",
+      "dimensions": "1200x802",
+      "wp_media_id": 531,
+      "article": "",
+      "date_used": "2026-07-20T20:57:49",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-r4i1bGtrK7U-unsplash-min-scaled-e1647402571749.jpg",
+      "topic": "brooke-lark-r4i1bGtrK7U-unsplash-min-scaled-e1647402571749",
+      "dimensions": "1658x2560",
+      "wp_media_id": 532,
+      "article": "",
+      "date_used": "2026-07-20T20:57:49",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-HlNcigvUi4Q-unsplash-min-min.jpg",
+      "topic": "brooke-lark-HlNcigvUi4Q-unsplash-min-min",
+      "dimensions": "1800x1200",
+      "wp_media_id": 533,
+      "article": "",
+      "date_used": "2026-07-20T20:57:50",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-scaled-1.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-scaled-1",
+      "dimensions": "1709x2560",
+      "wp_media_id": 534,
+      "article": "",
+      "date_used": "2026-07-20T20:57:51",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-1.jpg",
+      "topic": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-1",
+      "dimensions": "1707x2560",
+      "wp_media_id": 535,
+      "article": "",
+      "date_used": "2026-07-20T20:57:53",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-1.jpg",
+      "topic": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-1",
+      "dimensions": "1707x2560",
+      "wp_media_id": 536,
+      "article": "",
+      "date_used": "2026-07-20T20:57:54",
+      "prompt": ""
+    },
+    {
+      "filename": "luisa-brimble-HvXEbkcXjSk-unsplash-min-e1647891776848.jpg",
+      "topic": "luisa-brimble-HvXEbkcXjSk-unsplash-min-e1647891776848",
+      "dimensions": "1200x1800",
+      "wp_media_id": 537,
+      "article": "",
+      "date_used": "2026-07-20T20:57:56",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584956-min-scaled-1.jpg",
+      "topic": "pexels-cottonbro-3584956-min-scaled-1",
+      "dimensions": "1707x2560",
+      "wp_media_id": 538,
+      "article": "",
+      "date_used": "2026-07-20T20:57:56",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584951-min-scaled-1.jpg",
+      "topic": "pexels-cottonbro-3584951-min-scaled-1",
+      "dimensions": "1707x2560",
+      "wp_media_id": 539,
+      "article": "",
+      "date_used": "2026-07-20T20:57:58",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-C1fMH2Vej8A-unsplash-min.jpg",
+      "topic": "brooke-lark-C1fMH2Vej8A-unsplash-min",
+      "dimensions": "1800x1347",
+      "wp_media_id": 540,
+      "article": "",
+      "date_used": "2026-07-20T20:57:59",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-aGjP08-HbYY-unsplash-min-e1647892537392.jpg",
+      "topic": "brooke-lark-aGjP08-HbYY-unsplash-min-e1647892537392",
+      "dimensions": "1200x1800",
+      "wp_media_id": 541,
+      "article": "",
+      "date_used": "2026-07-20T20:58:00",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-1.jpg",
+      "topic": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-1",
+      "dimensions": "683x1024",
+      "wp_media_id": 542,
+      "article": "",
+      "date_used": "2026-07-20T20:58:01",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-1.jpg",
+      "topic": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-1",
+      "dimensions": "676x1024",
+      "wp_media_id": 543,
+      "article": "",
+      "date_used": "2026-07-20T20:58:01",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-xo2x_3D1s6Y-unsplash-min-edited.jpg",
+      "topic": "brooke-lark-xo2x_3D1s6Y-unsplash-min-edited",
+      "dimensions": "1798x2402",
+      "wp_media_id": 544,
+      "article": "",
+      "date_used": "2026-07-20T20:58:01",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-HlNcigvUi4Q-unsplash-min-1.jpg",
+      "topic": "brooke-lark-HlNcigvUi4Q-unsplash-min-1",
+      "dimensions": "1800x1200",
+      "wp_media_id": 545,
+      "article": "",
+      "date_used": "2026-07-20T20:58:03",
+      "prompt": ""
+    },
+    {
+      "filename": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-1.jpg",
+      "topic": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-1",
+      "dimensions": "1707x2560",
+      "wp_media_id": 546,
+      "article": "",
+      "date_used": "2026-07-20T20:58:04",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584950-min-684x1024-1.jpg",
+      "topic": "pexels-cottonbro-3584950-min-684x1024-1",
+      "dimensions": "684x1024",
+      "wp_media_id": 547,
+      "article": "",
+      "date_used": "2026-07-20T20:58:06",
+      "prompt": ""
+    },
+    {
+      "filename": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-1.jpg",
+      "topic": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-1",
+      "dimensions": "683x1024",
+      "wp_media_id": 548,
+      "article": "",
+      "date_used": "2026-07-20T20:58:06",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-684x1024-1.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-684x1024-1",
+      "dimensions": "684x1024",
+      "wp_media_id": 549,
+      "article": "",
+      "date_used": "2026-07-20T20:58:06",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-1.jpg",
+      "topic": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-1",
+      "dimensions": "691x1024",
+      "wp_media_id": 550,
+      "article": "",
+      "date_used": "2026-07-20T20:58:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-50-1.webp",
+      "topic": "Design sans titre (50) (1)",
+      "dimensions": "500x500",
+      "wp_media_id": 558,
+      "article": "",
+      "date_used": "2026-07-21T19:42:18",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-51.png",
+      "topic": "Design sans titre (51)",
+      "dimensions": "500x500",
+      "wp_media_id": 561,
+      "article": "",
+      "date_used": "2026-07-21T20:59:38",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-55.png",
+      "topic": "Design sans titre (55)",
+      "dimensions": "677x369",
+      "wp_media_id": 565,
+      "article": "",
+      "date_used": "2026-07-21T21:29:06",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-scaled-2.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-scaled-2",
+      "dimensions": "1709x2560",
+      "wp_media_id": 609,
+      "article": "",
+      "date_used": "2026-07-23T18:44:42",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-2.jpg",
+      "topic": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-2",
+      "dimensions": "1707x2560",
+      "wp_media_id": 610,
+      "article": "",
+      "date_used": "2026-07-23T18:44:44",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-2.jpg",
+      "topic": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-2",
+      "dimensions": "1707x2560",
+      "wp_media_id": 611,
+      "article": "",
+      "date_used": "2026-07-23T18:44:46",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584956-min-scaled-2.jpg",
+      "topic": "pexels-cottonbro-3584956-min-scaled-2",
+      "dimensions": "1707x2560",
+      "wp_media_id": 612,
+      "article": "",
+      "date_used": "2026-07-23T18:44:47",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584951-min-scaled-2.jpg",
+      "topic": "pexels-cottonbro-3584951-min-scaled-2",
+      "dimensions": "1707x2560",
+      "wp_media_id": 613,
+      "article": "",
+      "date_used": "2026-07-23T18:44:49",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-2.jpg",
+      "topic": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-2",
+      "dimensions": "683x1024",
+      "wp_media_id": 614,
+      "article": "",
+      "date_used": "2026-07-23T18:44:50",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-2.jpg",
+      "topic": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-2",
+      "dimensions": "676x1024",
+      "wp_media_id": 615,
+      "article": "",
+      "date_used": "2026-07-23T18:44:50",
+      "prompt": ""
+    },
+    {
+      "filename": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-2.jpg",
+      "topic": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-2",
+      "dimensions": "1707x2560",
+      "wp_media_id": 616,
+      "article": "",
+      "date_used": "2026-07-23T18:44:50",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584950-min-684x1024-2.jpg",
+      "topic": "pexels-cottonbro-3584950-min-684x1024-2",
+      "dimensions": "684x1024",
+      "wp_media_id": 617,
+      "article": "",
+      "date_used": "2026-07-23T18:44:52",
+      "prompt": ""
+    },
+    {
+      "filename": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-2.jpg",
+      "topic": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-2",
+      "dimensions": "683x1024",
+      "wp_media_id": 618,
+      "article": "",
+      "date_used": "2026-07-23T18:44:52",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-684x1024-2.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-684x1024-2",
+      "dimensions": "684x1024",
+      "wp_media_id": 619,
+      "article": "",
+      "date_used": "2026-07-23T18:44:52",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-2.jpg",
+      "topic": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-2",
+      "dimensions": "691x1024",
+      "wp_media_id": 620,
+      "article": "",
+      "date_used": "2026-07-23T18:44:53",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-scaled-3.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-scaled-3",
+      "dimensions": "1709x2560",
+      "wp_media_id": 628,
+      "article": "",
+      "date_used": "2026-07-23T20:36:37",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-3.jpg",
+      "topic": "brooke-lark-3TwtvW1vDCw-unsplash-min-scaled-3",
+      "dimensions": "1707x2560",
+      "wp_media_id": 629,
+      "article": "",
+      "date_used": "2026-07-23T20:36:39",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-3.jpg",
+      "topic": "brooke-lark-ius7kAeDFjE-unsplash-min-scaled-3",
+      "dimensions": "1707x2560",
+      "wp_media_id": 630,
+      "article": "",
+      "date_used": "2026-07-23T20:36:40",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584956-min-scaled-3.jpg",
+      "topic": "pexels-cottonbro-3584956-min-scaled-3",
+      "dimensions": "1707x2560",
+      "wp_media_id": 631,
+      "article": "",
+      "date_used": "2026-07-23T20:36:42",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584951-min-scaled-3.jpg",
+      "topic": "pexels-cottonbro-3584951-min-scaled-3",
+      "dimensions": "1707x2560",
+      "wp_media_id": 632,
+      "article": "",
+      "date_used": "2026-07-23T20:36:43",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-3.jpg",
+      "topic": "brooke-lark-RrzeCGujVfU-unsplash-min-1-683x1024-3",
+      "dimensions": "683x1024",
+      "wp_media_id": 633,
+      "article": "",
+      "date_used": "2026-07-23T20:36:45",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-3.jpg",
+      "topic": "brooke-lark-AgD6OBNXF0Q-unsplash-min-676x1024-3",
+      "dimensions": "676x1024",
+      "wp_media_id": 634,
+      "article": "",
+      "date_used": "2026-07-23T20:36:45",
+      "prompt": ""
+    },
+    {
+      "filename": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-3.jpg",
+      "topic": "heather-barnes-hLOLcUwR0Y4-unsplash-min-scaled-3",
+      "dimensions": "1707x2560",
+      "wp_media_id": 635,
+      "article": "",
+      "date_used": "2026-07-23T20:36:45",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-cottonbro-3584950-min-684x1024-3.jpg",
+      "topic": "pexels-cottonbro-3584950-min-684x1024-3",
+      "dimensions": "684x1024",
+      "wp_media_id": 636,
+      "article": "",
+      "date_used": "2026-07-23T20:36:47",
+      "prompt": ""
+    },
+    {
+      "filename": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-3.jpg",
+      "topic": "bruna-branco-IK2ep3jMnHA-unsplash-min-683x1024-3",
+      "dimensions": "683x1024",
+      "wp_media_id": 637,
+      "article": "",
+      "date_used": "2026-07-23T20:36:47",
+      "prompt": ""
+    },
+    {
+      "filename": "libby-penner-giHzummskZQ-unsplash-min-684x1024-3.jpg",
+      "topic": "libby-penner-giHzummskZQ-unsplash-min-684x1024-3",
+      "dimensions": "684x1024",
+      "wp_media_id": 638,
+      "article": "",
+      "date_used": "2026-07-23T20:36:47",
+      "prompt": ""
+    },
+    {
+      "filename": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-3.jpg",
+      "topic": "brooke-lark-AdMHAf_cdns-unsplash-min-691x1024-3",
+      "dimensions": "691x1024",
+      "wp_media_id": 639,
+      "article": "",
+      "date_used": "2026-07-23T20:36:47",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-59.png",
+      "topic": "Design sans titre (59)",
+      "dimensions": "500x500",
+      "wp_media_id": 675,
+      "article": "",
+      "date_used": "2026-07-26T00:21:19",
+      "prompt": ""
+    },
+    {
+      "filename": "cropped-Design-sans-titre-51.png",
+      "topic": "cropped-Design-sans-titre-51.png",
+      "dimensions": "500x500",
+      "wp_media_id": 677,
+      "article": "",
+      "date_used": "2026-07-26T00:25:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-61.png",
+      "topic": "Design sans titre (61)",
+      "dimensions": "1000x1000",
+      "wp_media_id": 680,
+      "article": "",
+      "date_used": "2026-07-26T10:17:43",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-62.png",
+      "topic": "Design sans titre (62)",
+      "dimensions": "1000x1000",
+      "wp_media_id": 700,
+      "article": "",
+      "date_used": "2026-07-26T18:43:10",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-63.png",
+      "topic": "Design sans titre (63)",
+      "dimensions": "1000x1000",
+      "wp_media_id": 704,
+      "article": "",
+      "date_used": "2026-07-26T19:04:45",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-1.png",
+      "topic": "Design sans titre (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 792,
+      "article": "",
+      "date_used": "2026-07-30T14:12:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-1-1.png",
+      "topic": "Design sans titre (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 793,
+      "article": "",
+      "date_used": "2026-07-30T14:13:52",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2.png",
+      "topic": "Design sans titre (2)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 794,
+      "article": "",
+      "date_used": "2026-07-30T14:13:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-3.png",
+      "topic": "Design sans titre (3)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 795,
+      "article": "",
+      "date_used": "2026-07-30T14:14:00",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre.png",
+      "topic": "Design sans titre",
+      "dimensions": "1000x1500",
+      "wp_media_id": 796,
+      "article": "",
+      "date_used": "2026-07-30T14:14:04",
+      "prompt": ""
+    },
+    {
+      "filename": "living-room.png",
+      "topic": "living room",
+      "dimensions": "1000x1500",
+      "wp_media_id": 799,
+      "article": "",
+      "date_used": "2026-07-30T20:09:28",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom.png",
+      "topic": "bedroom",
+      "dimensions": "1000x1500",
+      "wp_media_id": 800,
+      "article": "",
+      "date_used": "2026-07-30T20:09:48",
+      "prompt": ""
+    },
+    {
+      "filename": "bathroom.png",
+      "topic": "bathroom",
+      "dimensions": "1000x1500",
+      "wp_media_id": 801,
+      "article": "",
+      "date_used": "2026-07-30T20:11:25",
+      "prompt": ""
+    },
+    {
+      "filename": "kitchen.png",
+      "topic": "kitchen",
+      "dimensions": "1000x1500",
+      "wp_media_id": 802,
+      "article": "",
+      "date_used": "2026-07-30T20:11:47",
+      "prompt": ""
+    },
+    {
+      "filename": "living-room-1.png",
+      "topic": "living room",
+      "dimensions": "1000x1500",
+      "wp_media_id": 803,
+      "article": "",
+      "date_used": "2026-07-30T20:12:14",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom-1.png",
+      "topic": "bedroom",
+      "dimensions": "1000x1500",
+      "wp_media_id": 804,
+      "article": "",
+      "date_used": "2026-07-30T20:12:38",
+      "prompt": ""
+    },
+    {
+      "filename": "image.png",
+      "topic": "image",
+      "dimensions": "918x501",
+      "wp_media_id": 836,
+      "article": "",
+      "date_used": "2026-07-31T14:35:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-68-1.png",
+      "topic": "Design sans titre (68) (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 866,
+      "article": "",
+      "date_used": "2026-08-01T18:19:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-69.webp",
+      "topic": "Design sans titre (69)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 879,
+      "article": "",
+      "date_used": "2026-08-01T19:46:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-70-1.jpg",
+      "topic": "Design sans titre (70) (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 881,
+      "article": "",
+      "date_used": "2026-08-01T19:47:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-71.webp",
+      "topic": "Design sans titre (71)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 892,
+      "article": "",
+      "date_used": "2026-08-01T22:22:57",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-72-1.jpg",
+      "topic": "Design sans titre (72) (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 893,
+      "article": "",
+      "date_used": "2026-08-01T22:26:36",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-73-1.png",
+      "topic": "Design sans titre (73) (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 905,
+      "article": "",
+      "date_used": "2026-08-02T00:42:00",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-74-1.png",
+      "topic": "Design sans titre (74) (1)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 906,
+      "article": "",
+      "date_used": "2026-08-02T00:43:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-75.webp",
+      "topic": "Design sans titre (75)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 916,
+      "article": "",
+      "date_used": "2026-08-02T08:02:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-76.webp",
+      "topic": "Design sans titre (76)",
+      "dimensions": "1000x1500",
+      "wp_media_id": 917,
+      "article": "",
+      "date_used": "2026-08-02T08:02:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-78.webp",
+      "topic": "Design sans titre (78)",
+      "dimensions": "1920x800",
+      "wp_media_id": 931,
+      "article": "",
+      "date_used": "2026-08-02T13:27:55",
+      "prompt": ""
+    },
+    {
+      "filename": "SALON-1.webp",
+      "topic": "SALON 1",
+      "dimensions": "500x500",
+      "wp_media_id": 962,
+      "article": "",
+      "date_used": "2026-08-03T20:35:23",
+      "prompt": ""
+    },
+    {
+      "filename": "SALON-2.webp",
+      "topic": "SALON 2",
+      "dimensions": "500x500",
+      "wp_media_id": 963,
+      "article": "",
+      "date_used": "2026-08-03T20:35:54",
+      "prompt": ""
+    },
+    {
+      "filename": "KITCHEN-2.webp",
+      "topic": "KITCHEN 2",
+      "dimensions": "500x500",
+      "wp_media_id": 964,
+      "article": "",
+      "date_used": "2026-08-03T20:39:01",
+      "prompt": ""
+    },
+    {
+      "filename": "BATHROOM-2.webp",
+      "topic": "BATHROOM 2",
+      "dimensions": "500x500",
+      "wp_media_id": 965,
+      "article": "",
+      "date_used": "2026-08-03T20:39:24",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom-2.webp",
+      "topic": "bedroom (2)",
+      "dimensions": "500x500",
+      "wp_media_id": 966,
+      "article": "",
+      "date_used": "2026-08-03T20:45:17",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-89.webp",
+      "topic": "Design sans titre (89)",
+      "dimensions": "500x500",
+      "wp_media_id": 985,
+      "article": "",
+      "date_used": "2026-08-05T22:31:17",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-89-1.webp",
+      "topic": "Design sans titre (89)",
+      "dimensions": "500x500",
+      "wp_media_id": 990,
+      "article": "",
+      "date_used": "2026-08-06T07:06:13",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-89-2.webp",
+      "topic": "Design sans titre (89)",
+      "dimensions": "500x500",
+      "wp_media_id": 991,
+      "article": "",
+      "date_used": "2026-08-06T07:12:24",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre.jpg",
+      "topic": "Design sans titre",
+      "dimensions": "1024x768",
+      "wp_media_id": 1006,
+      "article": "",
+      "date_used": "2026-08-06T14:50:02",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-1.jpg",
+      "topic": "Design sans titre (1)",
+      "dimensions": "1024x768",
+      "wp_media_id": 1009,
+      "article": "",
+      "date_used": "2026-08-06T14:55:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Gemini_Generated_Image_olu45golu45golu4.png",
+      "topic": "Gemini_Generated_Image_olu45golu45golu4",
+      "dimensions": "1408x768",
+      "wp_media_id": 1010,
+      "article": "",
+      "date_used": "2026-08-06T14:55:52",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-1.png",
+      "topic": "Design sans titre (1)",
+      "dimensions": "1024x768",
+      "wp_media_id": 1012,
+      "article": "",
+      "date_used": "2026-08-06T15:10:21",
+      "prompt": ""
+    },
+    {
+      "filename": "patio.webp",
+      "topic": "patio",
+      "dimensions": "1920x1080",
+      "wp_media_id": 1017,
+      "article": "",
+      "date_used": "2026-08-06T17:35:11",
+      "prompt": ""
+    },
+    {
+      "filename": "Gemini_Generated_Image_olu45golu45golu4.webp",
+      "topic": "Gemini_Generated_Image_olu45golu45golu4",
+      "dimensions": "1408x768",
+      "wp_media_id": 1018,
+      "article": "",
+      "date_used": "2026-08-06T17:38:50",
+      "prompt": ""
+    },
+    {
+      "filename": "lighting.webp",
+      "topic": "lighting",
+      "dimensions": "1408x768",
+      "wp_media_id": 1019,
+      "article": "",
+      "date_used": "2026-08-06T17:41:40",
+      "prompt": ""
+    },
+    {
+      "filename": "fire.webp",
+      "topic": "fire",
+      "dimensions": "1408x768",
+      "wp_media_id": 1020,
+      "article": "",
+      "date_used": "2026-08-06T17:42:30",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-90.webp",
+      "topic": "Design sans titre (90)",
+      "dimensions": "1920x1080",
+      "wp_media_id": 1021,
+      "article": "",
+      "date_used": "2026-08-06T18:33:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-07T185623.935.webp",
+      "topic": "Design sans titre - 2026-08-07T185623.935",
+      "dimensions": "800x600",
+      "wp_media_id": 1051,
+      "article": "",
+      "date_used": "2026-08-07T18:02:43",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-07T191137.297-1.webp",
+      "topic": "Design sans titre - 2026-08-07T191137.297 (1)",
+      "dimensions": "1024x768",
+      "wp_media_id": 1052,
+      "article": "",
+      "date_used": "2026-08-07T18:14:05",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-93-1.webp",
+      "topic": "Design sans titre (93) (1)",
+      "dimensions": "1980x1080",
+      "wp_media_id": 1054,
+      "article": "",
+      "date_used": "2026-08-07T18:38:51",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-Presentation-6.webp",
+      "topic": "Sans titre (Présentation) (6)",
+      "dimensions": "1920x1080",
+      "wp_media_id": 1066,
+      "article": "",
+      "date_used": "2026-08-07T20:00:48",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T223629.867.webp",
+      "topic": "Design sans titre - 2026-08-31T223629.867",
+      "dimensions": "550x380",
+      "wp_media_id": 1129,
+      "article": "",
+      "date_used": "2026-08-31T22:27:51",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T223629.867-1.webp",
+      "topic": "Design sans titre - 2026-08-31T223629.867",
+      "dimensions": "550x380",
+      "wp_media_id": 1130,
+      "article": "",
+      "date_used": "2026-08-31T22:28:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T223119.828.webp",
+      "topic": "Design sans titre - 2026-08-31T223119.828",
+      "dimensions": "550x380",
+      "wp_media_id": 1131,
+      "article": "",
+      "date_used": "2026-08-31T22:28:22",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T223119.828-1.webp",
+      "topic": "Design sans titre - 2026-08-31T223119.828",
+      "dimensions": "550x380",
+      "wp_media_id": 1132,
+      "article": "",
+      "date_used": "2026-08-31T22:34:18",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T223629.867-2.webp",
+      "topic": "Design sans titre - 2026-08-31T223629.867",
+      "dimensions": "550x380",
+      "wp_media_id": 1133,
+      "article": "",
+      "date_used": "2026-08-31T22:34:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T234959.585.webp",
+      "topic": "Design sans titre - 2026-08-31T234959.585",
+      "dimensions": "500x500",
+      "wp_media_id": 1137,
+      "article": "",
+      "date_used": "2026-08-31T22:52:13",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-08-31T235055.874.webp",
+      "topic": "Design sans titre - 2026-08-31T235055.874",
+      "dimensions": "500x500",
+      "wp_media_id": 1138,
+      "article": "",
+      "date_used": "2026-08-31T22:52:27",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-01T181402.946.webp",
+      "topic": "Design sans titre - 2026-09-01T181402.946",
+      "dimensions": "500x500",
+      "wp_media_id": 1145,
+      "article": "",
+      "date_used": "2026-09-01T17:15:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-01T181402.946-1.webp",
+      "topic": "Design sans titre - 2026-09-01T181402.946",
+      "dimensions": "500x500",
+      "wp_media_id": 1146,
+      "article": "",
+      "date_used": "2026-09-01T17:29:17",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-01T183016.728.webp",
+      "topic": "Design sans titre - 2026-09-01T183016.728",
+      "dimensions": "500x500",
+      "wp_media_id": 1147,
+      "article": "",
+      "date_used": "2026-09-01T17:31:07",
+      "prompt": ""
+    },
+    {
+      "filename": "modern-living-room-decor.jpg",
+      "topic": "modern-living-room-decor",
+      "dimensions": "544x800",
+      "wp_media_id": 1164,
+      "article": "",
+      "date_used": "2026-09-06T10:17:04",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T220927.698.webp",
+      "topic": "Design sans titre - 2026-09-09T220927.698",
+      "dimensions": "1024x578",
+      "wp_media_id": 1202,
+      "article": "",
+      "date_used": "2026-09-09T21:14:33",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T222739.577.webp",
+      "topic": "Design sans titre - 2026-09-09T222739.577",
+      "dimensions": "1024x578",
+      "wp_media_id": 1204,
+      "article": "",
+      "date_used": "2026-09-09T21:31:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T223642.361.webp",
+      "topic": "Design sans titre - 2026-09-09T223642.361",
+      "dimensions": "1024x578",
+      "wp_media_id": 1206,
+      "article": "",
+      "date_used": "2026-09-09T21:38:42",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T224536.522.webp",
+      "topic": "Design sans titre - 2026-09-09T224536.522",
+      "dimensions": "1024x578",
+      "wp_media_id": 1208,
+      "article": "",
+      "date_used": "2026-09-09T21:48:18",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T225834.863.webp",
+      "topic": "Design sans titre - 2026-09-09T225834.863",
+      "dimensions": "1024x578",
+      "wp_media_id": 1210,
+      "article": "",
+      "date_used": "2026-09-09T21:59:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T230716.366.webp",
+      "topic": "Design sans titre - 2026-09-09T230716.366",
+      "dimensions": "1024x578",
+      "wp_media_id": 1212,
+      "article": "",
+      "date_used": "2026-09-09T22:10:56",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-artbovich-6238614-scaled.webp",
+      "topic": "pexels-artbovich-6238614",
+      "dimensions": "2560x1709",
+      "wp_media_id": 1213,
+      "article": "",
+      "date_used": "2026-09-09T22:15:42",
+      "prompt": ""
+    },
+    {
+      "filename": "pexels-artbovich-6238614-1-scaled.webp",
+      "topic": "pexels-artbovich-6238614",
+      "dimensions": "2560x1709",
+      "wp_media_id": 1214,
+      "article": "",
+      "date_used": "2026-09-09T22:16:22",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T232912.162-1.webp",
+      "topic": "Design sans titre - 2026-09-09T232912.162 (1)",
+      "dimensions": "1024x578",
+      "wp_media_id": 1216,
+      "article": "",
+      "date_used": "2026-09-09T22:31:24",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-09T230716.366.png",
+      "topic": "Design sans titre - 2026-09-09T230716.366",
+      "dimensions": "1024x578",
+      "wp_media_id": 1218,
+      "article": "",
+      "date_used": "2026-09-10T18:16:22",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-10T210227.816.webp",
+      "topic": "Design sans titre - 2026-09-10T210227.816",
+      "dimensions": "1200x675",
+      "wp_media_id": 1220,
+      "article": "",
+      "date_used": "2026-09-10T20:04:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px.webp",
+      "topic": "Sans titre (1200 x 675 px)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1222,
+      "article": "",
+      "date_used": "2026-09-10T20:13:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1.webp",
+      "topic": "Sans titre (1200 x 675 px)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1223,
+      "article": "warm-minimalism-interior-design",
+      "date_used": "2026-09-10T20:15:11",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-11T080600.549-1.webp",
+      "topic": "Design sans titre - 2026-09-11T080600.549 (1)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1226,
+      "article": "",
+      "date_used": "2026-09-11T07:11:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-11T081822.431.webp",
+      "topic": "Design sans titre - 2026-09-11T081822.431",
+      "dimensions": "1000x667",
+      "wp_media_id": 1228,
+      "article": "",
+      "date_used": "2026-09-11T07:19:20",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1230,
+      "article": "",
+      "date_used": "2026-09-11T17:30:01",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1232,
+      "article": "",
+      "date_used": "2026-09-11T17:36:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1234,
+      "article": "",
+      "date_used": "2026-09-11T17:43:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1) (1)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1236,
+      "article": "",
+      "date_used": "2026-09-11T17:51:05",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1238,
+      "article": "",
+      "date_used": "2026-09-11T17:57:35",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1239,
+      "article": "",
+      "date_used": "2026-09-11T17:58:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1200-x-675-px.webp",
+      "topic": "Sans titre (1200 x 675 px) (1200 x 675 px)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1256,
+      "article": "",
+      "date_used": "2026-09-12T18:55:33",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1277,
+      "article": "",
+      "date_used": "2026-09-13T14:12:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-3.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (3)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1279,
+      "article": "",
+      "date_used": "2026-09-13T14:25:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1292,
+      "article": "",
+      "date_used": "2026-09-13T21:01:30",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1294,
+      "article": "",
+      "date_used": "2026-09-13T21:15:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1297,
+      "article": "",
+      "date_used": "2026-09-13T21:35:00",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1308,
+      "article": "",
+      "date_used": "2026-09-14T13:16:30",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-2.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (2)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1309,
+      "article": "",
+      "date_used": "2026-09-14T13:37:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-3.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (3)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1311,
+      "article": "",
+      "date_used": "2026-09-14T13:47:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-4.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (4)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1318,
+      "article": "",
+      "date_used": "2026-09-14T15:46:15",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-5.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (5)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1320,
+      "article": "",
+      "date_used": "2026-09-14T17:23:39",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-6.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (6)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1322,
+      "article": "",
+      "date_used": "2026-09-14T17:33:33",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-4-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (4)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1329,
+      "article": "",
+      "date_used": "2026-09-14T18:17:10",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-5-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (5)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1330,
+      "article": "",
+      "date_used": "2026-09-14T18:17:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-1000-x-667-px-6-1.webp",
+      "topic": "Sans titre (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (1000 x 667 px) (6)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1331,
+      "article": "",
+      "date_used": "2026-09-14T18:18:18",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-15T180607.352-1.webp",
+      "topic": "Design sans titre - 2026-09-15T180607.352 (1)",
+      "dimensions": "1200x800",
+      "wp_media_id": 1352,
+      "article": "how-to-layer-textures-in-a-room",
+      "date_used": "2026-09-15T18:04:07",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-15T194008.900.webp",
+      "topic": "Design sans titre - 2026-09-15T194008.900",
+      "dimensions": "1200x800",
+      "wp_media_id": 1354,
+      "article": "",
+      "date_used": "2026-09-15T18:47:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-15T201419.735.webp",
+      "topic": "Design sans titre - 2026-09-15T201419.735",
+      "dimensions": "1200x800",
+      "wp_media_id": 1357,
+      "article": "",
+      "date_used": "2026-09-16T21:19:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-16T230410.017.webp",
+      "topic": "Design sans titre - 2026-09-16T230410.017",
+      "dimensions": "1200x800",
+      "wp_media_id": 1359,
+      "article": "",
+      "date_used": "2026-09-16T22:05:53",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-17T175309.332.webp",
+      "topic": "Design sans titre - 2026-09-17T175309.332",
+      "dimensions": "1200x800",
+      "wp_media_id": 1361,
+      "article": "",
+      "date_used": "2026-09-17T16:54:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-17T181447.879.webp",
+      "topic": "Design sans titre - 2026-09-17T181447.879",
+      "dimensions": "1200x800",
+      "wp_media_id": 1365,
+      "article": "",
+      "date_used": "2026-09-17T17:15:45",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-17T210850.698-1.webp",
+      "topic": "Design sans titre - 2026-09-17T210850.698 (1)",
+      "dimensions": "1200x800",
+      "wp_media_id": 1368,
+      "article": "",
+      "date_used": "2026-09-17T20:11:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-18T205755.260.webp",
+      "topic": "Design sans titre - 2026-09-18T205755.260",
+      "dimensions": "1200x800",
+      "wp_media_id": 1393,
+      "article": "",
+      "date_used": "2026-09-18T19:58:51",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-19T172635.895.webp",
+      "topic": "Design sans titre - 2026-09-19T172635.895",
+      "dimensions": "1600x900",
+      "wp_media_id": 1401,
+      "article": "",
+      "date_used": "2026-09-19T16:29:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-19T220113.702.webp",
+      "topic": "Design sans titre - 2026-09-19T220113.702",
+      "dimensions": "1000x667",
+      "wp_media_id": 1404,
+      "article": "",
+      "date_used": "2026-09-19T21:02:43",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-19T231519.543.webp",
+      "topic": "Design sans titre - 2026-09-19T231519.543",
+      "dimensions": "1000x667",
+      "wp_media_id": 1407,
+      "article": "",
+      "date_used": "2026-09-19T22:16:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-19T234537.951-2.webp",
+      "topic": "Design sans titre - 2026-09-19T234537.951 (2)",
+      "dimensions": "1000x667",
+      "wp_media_id": 1409,
+      "article": "",
+      "date_used": "2026-09-19T22:53:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-20T074933.226.webp",
+      "topic": "Design sans titre - 2026-09-20T074933.226",
+      "dimensions": "1000x667",
+      "wp_media_id": 1417,
+      "article": "",
+      "date_used": "2026-09-20T06:50:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-1.webp",
+      "topic": "Sans titre (1920 x 850 px) (1)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1419,
+      "article": "",
+      "date_used": "2026-09-20T11:33:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-1-2.webp",
+      "topic": "Sans titre (1920 x 850 px) (1) (2)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1452,
+      "article": "",
+      "date_used": "2026-09-20T19:03:57",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-1-2-1.webp",
+      "topic": "Sans titre (1920 x 850 px) (1) (2)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1453,
+      "article": "",
+      "date_used": "2026-09-20T19:04:19",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1467,
+      "article": "best-materials-for-warm-minimalism",
+      "date_used": "2026-09-20T20:46:19",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-2.webp",
+      "topic": "Sans titre (1200 x 675 px) (2)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1468,
+      "article": "warm-minimalism-vs-japandi",
+      "date_used": "2026-09-20T21:14:04",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-3.webp",
+      "topic": "Sans titre (1200 x 675 px) (3)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1469,
+      "article": "principles-of-a-warm-minimalist-home",
+      "date_used": "2026-09-20T21:50:20",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-4.webp",
+      "topic": "Sans titre (1200 x 675 px) (4)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1470,
+      "article": "warm-minimalist-home-on-a-budget",
+      "date_used": "2026-09-20T22:28:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-5-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (5) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1504,
+      "article": "",
+      "date_used": "2026-09-21T23:28:24",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-5.webp",
+      "topic": "Sans titre (1200 x 675 px) (5)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1505,
+      "article": "",
+      "date_used": "2026-09-21T23:28:33",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-22T002312.606.webp",
+      "topic": "Design sans titre - 2026-09-22T002312.606",
+      "dimensions": "1200x675",
+      "wp_media_id": 1506,
+      "article": "",
+      "date_used": "2026-09-21T23:28:45",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-6.webp",
+      "topic": "Sans titre (1200 x 675 px)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1507,
+      "article": "why-minimalism-feels-cold",
+      "date_used": "2026-09-22T12:32:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1-2.webp",
+      "topic": "Sans titre (1200 x 675 px) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1509,
+      "article": "",
+      "date_used": "2026-09-22T14:29:00",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1-3.webp",
+      "topic": "Sans titre (1200 x 675 px) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1510,
+      "article": "",
+      "date_used": "2026-09-22T14:36:07",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1-1-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (1) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1511,
+      "article": "",
+      "date_used": "2026-09-22T14:36:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-3-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (3)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1512,
+      "article": "travertine-interior-design",
+      "date_used": "2026-09-22T14:37:27",
+      "prompt": ""
+    },
+    {
+      "filename": "Gemini_Generated_Image_jhy5tijhy5tijhy5.webp",
+      "topic": "Gemini_Generated_Image_jhy5tijhy5tijhy5",
+      "dimensions": "1088x992",
+      "wp_media_id": 1514,
+      "article": "",
+      "date_used": "2026-09-22T15:07:04",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-6-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (6)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1516,
+      "article": "",
+      "date_used": "2026-09-22T19:18:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-7.webp",
+      "topic": "Sans titre (1200 x 675 px) (7)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1521,
+      "article": "",
+      "date_used": "2026-09-22T20:07:48",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-8.webp",
+      "topic": "Sans titre (1200 x 675 px) (8)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1524,
+      "article": "",
+      "date_used": "2026-09-22T20:16:09",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-9.webp",
+      "topic": "Sans titre (1200 x 675 px) (9)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1527,
+      "article": "",
+      "date_used": "2026-09-22T20:39:13",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-22T222616.290.webp",
+      "topic": "Design sans titre - 2026-09-22T222616.290",
+      "dimensions": "1600x900",
+      "wp_media_id": 1536,
+      "article": "boucle-wool-decor",
+      "date_used": "2026-09-22T21:27:29",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-22T223747.776-1.webp",
+      "topic": "Design sans titre - 2026-09-22T223747.776 (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1537,
+      "article": "",
+      "date_used": "2026-09-22T21:39:22",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-22T225317.916.webp",
+      "topic": "Design sans titre - 2026-09-22T225317.916",
+      "dimensions": "1200x675",
+      "wp_media_id": 1539,
+      "article": "",
+      "date_used": "2026-09-22T21:54:55",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-22T230546.279-1.webp",
+      "topic": "Design sans titre - 2026-09-22T230546.279 (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1542,
+      "article": "",
+      "date_used": "2026-09-22T22:07:01",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-23T000653.929.webp",
+      "topic": "Design sans titre - 2026-09-23T000653.929",
+      "dimensions": "1920x850",
+      "wp_media_id": 1546,
+      "article": "raw-wood-texture-decor",
+      "date_used": "2026-09-22T23:07:53",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-23T002815.087.webp",
+      "topic": "Design sans titre - 2026-09-23T002815.087",
+      "dimensions": "1200x675",
+      "wp_media_id": 1547,
+      "article": "",
+      "date_used": "2026-09-22T23:29:13",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-23T212734.099.webp",
+      "topic": "Design sans titre - 2026-09-23T212734.099",
+      "dimensions": "1200x675",
+      "wp_media_id": 1550,
+      "article": "",
+      "date_used": "2026-09-23T20:29:52",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-23T214731.532.webp",
+      "topic": "Design sans titre - 2026-09-23T214731.532",
+      "dimensions": "1200x675",
+      "wp_media_id": 1552,
+      "article": "",
+      "date_used": "2026-09-23T20:50:10",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-23T231827.534.webp",
+      "topic": "Design sans titre - 2026-09-23T231827.534",
+      "dimensions": "1600x900",
+      "wp_media_id": 1557,
+      "article": "warm-minimalist-color-palette",
+      "date_used": "2026-09-23T22:23:34",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T192729.684.webp",
+      "topic": "Design sans titre - 2026-09-24T192729.684",
+      "dimensions": "1200x675",
+      "wp_media_id": 1559,
+      "article": "",
+      "date_used": "2026-09-24T18:30:07",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T195049.576-1.webp",
+      "topic": "Design sans titre - 2026-09-24T195049.576 (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1563,
+      "article": "",
+      "date_used": "2026-09-24T19:00:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T201232.567.webp",
+      "topic": "Design sans titre - 2026-09-24T201232.567",
+      "dimensions": "1200x675",
+      "wp_media_id": 1565,
+      "article": "",
+      "date_used": "2026-09-24T19:14:14",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T205516.888.webp",
+      "topic": "Design sans titre - 2026-09-24T205516.888",
+      "dimensions": "1200x675",
+      "wp_media_id": 1568,
+      "article": "",
+      "date_used": "2026-09-24T19:57:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T211709.550.webp",
+      "topic": "Design sans titre - 2026-09-24T211709.550",
+      "dimensions": "1200x675",
+      "wp_media_id": 1571,
+      "article": "",
+      "date_used": "2026-09-24T20:22:54",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T214052.536.webp",
+      "topic": "Design sans titre - 2026-09-24T214052.536",
+      "dimensions": "1200x675",
+      "wp_media_id": 1575,
+      "article": "",
+      "date_used": "2026-09-24T20:42:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-24T222239.806.webp",
+      "topic": "Design sans titre - 2026-09-24T222239.806",
+      "dimensions": "1200x675",
+      "wp_media_id": 1578,
+      "article": "",
+      "date_used": "2026-09-24T21:25:15",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-35.webp",
+      "topic": "Design sans titre (35)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1585,
+      "article": "terracotta-neutral-palette-decor-ideas",
+      "date_used": "2026-09-25T16:08:02",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-25T221053.031.webp",
+      "topic": "Design sans titre - 2026-09-25T221053.031",
+      "dimensions": "1200x675",
+      "wp_media_id": 1587,
+      "article": "",
+      "date_used": "2026-09-25T21:12:17",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-25T222629.504-1.webp",
+      "topic": "Design sans titre - 2026-09-25T222629.504 (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1589,
+      "article": "",
+      "date_used": "2026-09-25T21:27:27",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-25T224028.955.webp",
+      "topic": "Design sans titre - 2026-09-25T224028.955",
+      "dimensions": "1200x675",
+      "wp_media_id": 1592,
+      "article": "",
+      "date_used": "2026-09-25T21:41:46",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-26T171826.124.webp",
+      "topic": "chocolate-brown-warm-minimalist-bedroom.webp",
+      "dimensions": "1600x900",
+      "wp_media_id": 1600,
+      "article": "chocolate-brown-interior-design",
+      "date_used": "2026-09-26T17:21:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Gemini_Generated_Image_yg990gyg990gyg99.webp",
+      "topic": "Gemini_Generated_Image_yg990gyg990gyg99",
+      "dimensions": "2528x1696",
+      "wp_media_id": 1602,
+      "article": "",
+      "date_used": "2026-09-26T17:35:42",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-26T173803.856.webp",
+      "topic": "Design sans titre - 2026-09-26T173803.856",
+      "dimensions": "1600x900",
+      "wp_media_id": 1603,
+      "article": "",
+      "date_used": "2026-09-26T17:39:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Why-Chocolate-Brown-Replaces-Black-in-a-Warm-Neutral-Palette.webp",
+      "topic": "Why Chocolate Brown Replaces Black in a Warm Neutral Palette",
+      "dimensions": "1600x900",
+      "wp_media_id": 1605,
+      "article": "",
+      "date_used": "2026-09-26T18:09:35",
+      "prompt": ""
+    },
+    {
+      "filename": "Why-Chocolate-Brown-Replaces-Black-in-a-Warm-Neutral-Palette-1-1.webp",
+      "topic": "Why Chocolate Brown Replaces Black in a Warm Neutral Palette (1) (1)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1608,
+      "article": "",
+      "date_used": "2026-09-26T18:25:07",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-26T222515.985-1.webp",
+      "topic": "Design sans titre - 2026-09-26T222515.985 (1)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1621,
+      "article": "",
+      "date_used": "2026-09-26T22:45:37",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-26T222515.985-1-2.webp",
+      "topic": "Design sans titre - 2026-09-26T222515.985 (1) (2)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1628,
+      "article": "",
+      "date_used": "2026-09-26T23:22:29",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-29T184310.752.webp",
+      "topic": "Design sans titre - 2026-09-29T184310.752",
+      "dimensions": "1200x675",
+      "wp_media_id": 1673,
+      "article": "layering-cream-and-beige-tones",
+      "date_used": "2026-09-29T18:44:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-11.webp",
+      "topic": "Sans titre (1200 x 675 px) (11)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1674,
+      "article": "",
+      "date_used": "2026-09-29T19:15:38",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1200-x-675-px-1.webp",
+      "topic": "Sans titre (1200 x 675 px) (1200 x 675 px) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1677,
+      "article": "",
+      "date_used": "2026-09-29T19:31:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1200-x-675-px-1200-x-675-px-1200-x-675-px-1200-x-675-px.webp",
+      "topic": "Sans titre (1200 x 675 px) (1200 x 675 px) (1200 x 675 px) (1200 x 675 px)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1680,
+      "article": "",
+      "date_used": "2026-09-29T19:50:38",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-30T193245.370.webp",
+      "topic": "warm-minimalist-living-room-earth-tones-palette",
+      "dimensions": "1600x900",
+      "wp_media_id": 1683,
+      "article": "earth-tones-interior-design",
+      "date_used": "2026-09-30T19:34:19",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-30T195012.493.webp",
+      "topic": "Design sans titre - 2026-09-30T195012.493",
+      "dimensions": "1200x675",
+      "wp_media_id": 1684,
+      "article": "",
+      "date_used": "2026-09-30T19:51:17",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-30T200222.807.webp",
+      "topic": "Design sans titre - 2026-09-30T200222.807",
+      "dimensions": "1200x675",
+      "wp_media_id": 1686,
+      "article": "",
+      "date_used": "2026-09-30T20:03:51",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-09-30T202528.642.webp",
+      "topic": "Design sans titre - 2026-09-30T202528.642",
+      "dimensions": "1200x675",
+      "wp_media_id": 1688,
+      "article": "",
+      "date_used": "2026-09-30T20:27:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-02T175633.239.webp",
+      "topic": "Design sans titre - 2026-10-02T175633.239",
+      "dimensions": "1920x850",
+      "wp_media_id": 1697,
+      "article": "",
+      "date_used": "2026-10-02T18:52:57",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-3.webp",
+      "topic": "Sans titre (1920 x 850 px) (3)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1699,
+      "article": "",
+      "date_used": "2026-10-03T16:04:55",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-3-1.webp",
+      "topic": "Sans titre (1920 x 850 px) (3)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1701,
+      "article": "",
+      "date_used": "2026-10-03T16:48:08",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-1920-x-850-px-1920-x-850-px.webp",
+      "topic": "Sans titre (1920 x 850 px) (1920 x 850 px)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1703,
+      "article": "",
+      "date_used": "2026-10-03T18:51:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-03T202427.627.webp",
+      "topic": "Design sans titre - 2026-10-03T202427.627",
+      "dimensions": "800x1200",
+      "wp_media_id": 1710,
+      "article": "",
+      "date_used": "2026-10-03T20:25:39",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre.png",
+      "topic": "Sans titre",
+      "dimensions": "1080x1440",
+      "wp_media_id": 1711,
+      "article": "",
+      "date_used": "2026-10-03T20:32:14",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-03T204858.005.webp",
+      "topic": "Design sans titre - 2026-10-03T204858.005",
+      "dimensions": "800x1200",
+      "wp_media_id": 1713,
+      "article": "",
+      "date_used": "2026-10-03T20:50:13",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-03T211340.612-1.webp",
+      "topic": "Design sans titre - 2026-10-03T211340.612 (1)",
+      "dimensions": "800x1200",
+      "wp_media_id": 1715,
+      "article": "",
+      "date_used": "2026-10-03T21:15:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-05T212342.513-1.webp",
+      "topic": "Design sans titre - 2026-10-05T212342.513 (1)",
+      "dimensions": "1920x850",
+      "wp_media_id": 1717,
+      "article": "",
+      "date_used": "2026-10-05T21:25:33",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-05T214902.276.webp",
+      "topic": "Design sans titre - 2026-10-05T214902.276",
+      "dimensions": "800x1200",
+      "wp_media_id": 1719,
+      "article": "",
+      "date_used": "2026-10-05T21:52:15",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-10-05T220321.490.webp",
+      "topic": "Design sans titre - 2026-10-05T220321.490",
+      "dimensions": "800x1200",
+      "wp_media_id": 1720,
+      "article": "",
+      "date_used": "2026-10-05T22:05:07",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-11-04T202936.877.webp",
+      "topic": "Design sans titre - 2026-11-04T202936.877",
+      "dimensions": "1080x1440",
+      "wp_media_id": 1727,
+      "article": "",
+      "date_used": "2026-11-04T20:33:26",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-11-04T204123.616.webp",
+      "topic": "Design sans titre - 2026-11-04T204123.616",
+      "dimensions": "800x1200",
+      "wp_media_id": 1728,
+      "article": "",
+      "date_used": "2026-11-04T20:42:37",
+      "prompt": ""
+    },
+    {
+      "filename": "Design-sans-titre-2026-11-04T211726.598.webp",
+      "topic": "Design sans titre - 2026-11-04T211726.598",
+      "dimensions": "800x1200",
+      "wp_media_id": 1729,
+      "article": "",
+      "date_used": "2026-11-04T21:18:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-6.webp",
+      "topic": "Sans titre (6)",
+      "dimensions": "1980x1080",
+      "wp_media_id": 1733,
+      "article": "",
+      "date_used": "2026-11-15T19:28:50",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-7.webp",
+      "topic": "Sans titre (7)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1734,
+      "article": "",
+      "date_used": "2026-11-15T20:20:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-8.webp",
+      "topic": "Sans titre (8)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1735,
+      "article": "",
+      "date_used": "2026-11-15T20:31:53",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-11.webp",
+      "topic": "Sans titre (11)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1736,
+      "article": "",
+      "date_used": "2026-11-15T21:56:26",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-12.webp",
+      "topic": "Sans titre (12)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1737,
+      "article": "",
+      "date_used": "2026-11-15T22:02:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Gemini_Generated_Image_t75h9at75h9at75h-1.webp",
+      "topic": "Gemini_Generated_Image_t75h9at75h9at75h (1)",
+      "dimensions": "1856x2304",
+      "wp_media_id": 1738,
+      "article": "",
+      "date_used": "2026-11-15T22:34:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-14.webp",
+      "topic": "Sans titre (14)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1740,
+      "article": "",
+      "date_used": "2026-11-15T22:56:55",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-16.webp",
+      "topic": "Sans titre (16)",
+      "dimensions": "800x1000",
+      "wp_media_id": 1741,
+      "article": "",
+      "date_used": "2026-11-15T23:17:42",
+      "prompt": ""
+    },
+    {
+      "filename": "living-room-1.webp",
+      "topic": "living room 1",
+      "dimensions": "600x900",
+      "wp_media_id": 1750,
+      "article": "",
+      "date_used": "2026-11-21T21:02:39",
+      "prompt": ""
+    },
+    {
+      "filename": "LIVING-ROOM-2-1.webp",
+      "topic": "LIVING ROOM 2 (1)",
+      "dimensions": "600x900",
+      "wp_media_id": 1751,
+      "article": "",
+      "date_used": "2026-11-21T21:02:49",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom-2.webp",
+      "topic": "bedroom 2",
+      "dimensions": "600x900",
+      "wp_media_id": 1754,
+      "article": "",
+      "date_used": "2026-11-21T22:28:27",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom-1.webp",
+      "topic": "bedroom 1",
+      "dimensions": "600x900",
+      "wp_media_id": 1755,
+      "article": "",
+      "date_used": "2026-11-21T22:28:41",
+      "prompt": ""
+    },
+    {
+      "filename": "KKITCHEN-1.webp",
+      "topic": "KKITCHEN 1",
+      "dimensions": "600x900",
+      "wp_media_id": 1756,
+      "article": "",
+      "date_used": "2026-11-21T23:30:39",
+      "prompt": ""
+    },
+    {
+      "filename": "KKITCHEN-2.webp",
+      "topic": "KKITCHEN 2",
+      "dimensions": "600x900",
+      "wp_media_id": 1757,
+      "article": "",
+      "date_used": "2026-11-21T23:30:54",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-living-room-banner.webp.webp",
+      "topic": "warm-minimalist-living-room-banner.webp",
+      "dimensions": "1920x850",
+      "wp_media_id": 1766,
+      "article": "",
+      "date_used": "2026-11-23T20:10:04",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-29.webp",
+      "topic": "Warm Minimalist Living Room Sectional Sofa and Round Coffee Table",
+      "dimensions": "1600x900",
+      "wp_media_id": 1775,
+      "article": "warm-minimalist-living-room",
+      "date_used": "2026-11-23T23:08:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-30.webp",
+      "topic": "Sans titre (30)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1778,
+      "article": "",
+      "date_used": "2026-11-24T19:02:27",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-living-room-sofa-table-rug.webp.webp",
+      "topic": "warm-minimalist-living-room-sofa-table-rug.webp",
+      "dimensions": "1200x675",
+      "wp_media_id": 1779,
+      "article": "",
+      "date_used": "2026-11-24T19:04:46",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-anchor-sofa-living-room.webp.webp",
+      "topic": "warm-minimalist-anchor-sofa-living-room.webp",
+      "dimensions": "1200x675",
+      "wp_media_id": 1782,
+      "article": "",
+      "date_used": "2026-11-24T19:18:07",
+      "prompt": ""
+    },
+    {
+      "filename": "One-deep-neutral-surface.webp",
+      "topic": "One deep neutral surface",
+      "dimensions": "1200x675",
+      "wp_media_id": 1785,
+      "article": "",
+      "date_used": "2026-11-24T19:57:02",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-boucle-sofa-linen-pillows-closeup.webp.webp",
+      "topic": "warm-minimalist-boucle-sofa-linen-pillows-closeup.webp",
+      "dimensions": "1200x675",
+      "wp_media_id": 1789,
+      "article": "",
+      "date_used": "2026-11-24T20:30:34",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Coffee-Table-Styled-with-Three-Curated-Objects.webp",
+      "topic": "Warm Minimalist Coffee Table Styled with Three Curated Objects",
+      "dimensions": "1200x675",
+      "wp_media_id": 1792,
+      "article": "",
+      "date_used": "2026-11-24T20:45:35",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-34-1.webp",
+      "topic": "Sans titre (34) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1799,
+      "article": "",
+      "date_used": "2026-11-24T22:05:38",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Living-Room-Rug-Sizing-Under-Sofa-Front-Legs.webp",
+      "topic": "Warm Minimalist Living Room Rug Sizing Under Sofa Front Legs",
+      "dimensions": "1200x675",
+      "wp_media_id": 1800,
+      "article": "",
+      "date_used": "2026-11-24T22:06:30",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-styled-open-shelves.webp.webp",
+      "topic": "warm-minimalist-styled-open-shelves.webp",
+      "dimensions": "1200x675",
+      "wp_media_id": 1804,
+      "article": "",
+      "date_used": "2026-11-24T22:41:03",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Living-Room-Anchored-by-One-Linen-Statement-Sofa.webp",
+      "topic": "Warm Minimalist Living Room Anchored by One Linen Statement Sofa",
+      "dimensions": "1600x900",
+      "wp_media_id": 1808,
+      "article": "living-room-sofa-rule-one-statement-piece",
+      "date_used": "2026-11-27T20:13:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Oatmeal-Boucle-Statement-Sofa-Anchoring-a-Warm-Minimalist-Living-Room-scaled.webp",
+      "topic": "Oatmeal Bouclé Statement Sofa Anchoring a Warm Minimalist Living Room",
+      "dimensions": "2560x1429",
+      "wp_media_id": 1810,
+      "article": "",
+      "date_used": "2026-11-27T20:41:53",
+      "prompt": ""
+    },
+    {
+      "filename": "90-Inch-Linen-Sofa-Scaled-Proportionally-to-a-Warm-Minimalist-Living-Room.webp",
+      "topic": "90-Inch Linen Sofa Scaled Proportionally to a Warm Minimalist Living Room",
+      "dimensions": "1200x675",
+      "wp_media_id": 1813,
+      "article": "",
+      "date_used": "2026-11-27T21:02:34",
+      "prompt": ""
+    },
+    {
+      "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up.webp",
+      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up",
+      "dimensions": "1200x675",
+      "wp_media_id": 1815,
+      "article": "",
+      "date_used": "2026-11-27T21:15:40",
+      "prompt": ""
+    },
+    {
+      "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up-2.webp",
+      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up (2)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1817,
+      "article": "",
+      "date_used": "2026-11-27T21:21:19",
+      "prompt": ""
+    },
+    {
+      "filename": "Quiet-Warm-Minimalist-Reading-Corner-with-Boucle-Armchair-and-Side-Table.webp",
+      "topic": "Quiet Warm Minimalist Reading Corner with Bouclé Armchair and Side Table",
+      "dimensions": "1200x675",
+      "wp_media_id": 1819,
+      "article": "",
+      "date_used": "2026-11-27T21:47:56",
+      "prompt": ""
+    },
+    {
+      "filename": "organic-modern-living-room.webp",
+      "topic": "organic modern living room",
+      "dimensions": "1200x675",
+      "wp_media_id": 1821,
+      "article": "",
+      "date_used": "2026-11-27T22:16:17",
+      "prompt": ""
+    },
+    {
+      "filename": "offee-Table-Styling-Rule-of-Three-with-Intentional-Negative-Space.webp",
+      "topic": "offee Table Styling Rule of Three with Intentional Negative Space",
+      "dimensions": "1600x900",
+      "wp_media_id": 1825,
+      "article": "coffee-table-styling",
+      "date_used": "2026-11-28T17:12:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Coffee-Table-Styling-Ideas-for-a-Calm-Warm-Minimalist-Living-Room.webp",
+      "topic": "Coffee Table Styling Ideas for a Calm Warm Minimalist Living Room",
+      "dimensions": "1200x675",
+      "wp_media_id": 1827,
+      "article": "",
+      "date_used": "2026-11-28T18:33:18",
+      "prompt": ""
+    },
+    {
+      "filename": "Natural-Materials-and-Textures-for-Lived-In-Coffee-Table-Styling.webp",
+      "topic": "Natural Materials and Textures for Lived-In Coffee Table Styling",
+      "dimensions": "1200x675",
+      "wp_media_id": 1829,
+      "article": "",
+      "date_used": "2026-11-28T19:04:02",
+      "prompt": ""
+    },
+    {
+      "filename": "Lived-In-Coffee-Table-Styling-with-Fresh-Tulips-Open-Book-and-Ceramic-Teacup.webp",
+      "topic": "Lived-In Coffee Table Styling with Fresh Tulips, Open Book, and Ceramic Teacup",
+      "dimensions": "1200x675",
+      "wp_media_id": 1831,
+      "article": "",
+      "date_used": "2026-11-28T19:21:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Coffee-Table-Styling-with-Woven-Basket-Wood-Beads-and-Reed-Diffuser.webp",
+      "topic": "Warm Minimalist Coffee Table Styling with Woven Basket, Wood Beads, and Reed Diffuser",
+      "dimensions": "1200x675",
+      "wp_media_id": 1833,
+      "article": "",
+      "date_used": "2026-11-28T19:35:27",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-46.webp",
+      "topic": "Sans titre (46)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1836,
+      "article": "",
+      "date_used": "2026-11-28T20:34:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Natural-Materials-and-Textures-for-Lived-In-Coffee-Table-Styling-1.webp",
+      "topic": "Natural Materials and Textures for Lived-In Coffee Table Styling",
+      "dimensions": "1200x675",
+      "wp_media_id": 1837,
+      "article": "",
+      "date_used": "2026-11-28T20:36:25",
+      "prompt": ""
+    },
+    {
+      "filename": "Essential-Coffee-Table-Styling-Formula-with-Books-Tray-and-Soft-Object.webp",
+      "topic": "Essential Coffee Table Styling Formula with Books, Tray, and Soft Object",
+      "dimensions": "1200x675",
+      "wp_media_id": 1839,
+      "article": "",
+      "date_used": "2026-11-28T20:42:35",
+      "prompt": ""
+    },
+    {
+      "filename": "Finished-Warm-Minimalist-Coffee-Table-Styling-with-Terracotta-and-Brown-Accents.webp",
+      "topic": "Finished Warm Minimalist Coffee Table Styling with Terracotta and Brown Accents",
+      "dimensions": "1200x675",
+      "wp_media_id": 1841,
+      "article": "",
+      "date_used": "2026-11-28T21:00:56",
+      "prompt": ""
+    },
+    {
+      "filename": "1-layered-rugs-living-room.webp",
+      "topic": "1-layered rugs living room",
+      "dimensions": "1600x900",
+      "wp_media_id": 1895,
+      "article": "",
+      "date_used": "2026-11-29T14:13:12",
+      "prompt": ""
+    },
+    {
+      "filename": "how-to-layer-living-room-rug-featured.webp",
+      "topic": "how-to-layer-living-room-rug-featured",
+      "dimensions": "1600x900",
+      "wp_media_id": 1896,
+      "article": "how-to-layer-a-living-room-rug",
+      "date_used": "2026-11-29T14:14:15",
+      "prompt": ""
+    },
+    {
+      "filename": "woven-natural-jute-rug-under-sofa-base-layer.webp",
+      "topic": "woven-natural-jute-rug-under-sofa-base-layer",
+      "dimensions": "1200x675",
+      "wp_media_id": 1897,
+      "article": "",
+      "date_used": "2026-11-29T14:21:06",
+      "prompt": ""
+    },
+    {
+      "filename": "large-area-rug-minimalist-living-room-layout.webp",
+      "topic": "large-area-rug-minimalist-living-room-layout",
+      "dimensions": "1200x675",
+      "wp_media_id": 1898,
+      "article": "",
+      "date_used": "2026-11-29T14:22:06",
+      "prompt": ""
+    },
+    {
+      "filename": "cream-wool-rug-layered-over-jute-rug.webp",
+      "topic": "cream-wool-rug-layered-over-jute-rug",
+      "dimensions": "1200x675",
+      "wp_media_id": 1899,
+      "article": "",
+      "date_used": "2026-11-29T14:22:48",
+      "prompt": ""
+    },
+    {
+      "filename": "layered-rug-edge-detail-hardwood-floor.webp",
+      "topic": "layered-rug-edge-detail-hardwood-floor",
+      "dimensions": "1200x675",
+      "wp_media_id": 1900,
+      "article": "",
+      "date_used": "2026-11-29T14:23:46",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Shelf-Edit-Styling-Bookshelves-the-Warm-Minimalist-Way.webp",
+      "topic": "The Shelf Edit Styling Bookshelves the Warm Minimalist Way",
+      "dimensions": "1600x900",
+      "wp_media_id": 1914,
+      "article": "warm-minimalist-shelf-styling",
+      "date_used": "2026-11-29T17:49:51",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Shelf-Edit-Styling-Bookshelves-the-Warm-Minimalist-Way-1.webp",
+      "topic": "The Shelf Edit Styling Bookshelves the Warm Minimalist Way",
+      "dimensions": "1600x900",
+      "wp_media_id": 1915,
+      "article": "",
+      "date_used": "2026-11-29T18:13:21",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Shelf-Edit-Styling-Bookshelves-the-Warm-Minimalist-Way-2.webp",
+      "topic": "The Shelf Edit Styling Bookshelves the Warm Minimalist Way (2)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1916,
+      "article": "",
+      "date_used": "2026-11-29T18:14:22",
+      "prompt": ""
+    },
+    {
+      "filename": "Start-by-editing-not-arranging.png",
+      "topic": "Start by editing, not arranging",
+      "dimensions": "1200x675",
+      "wp_media_id": 1919,
+      "article": "",
+      "date_used": "2026-11-29T18:37:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-51-2.webp",
+      "topic": "Sans titre (51) (2)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1921,
+      "article": "",
+      "date_used": "2026-11-29T18:51:01",
+      "prompt": ""
+    },
+    {
+      "filename": "Spining-out-for-reference.webp",
+      "topic": "Spining out for reference",
+      "dimensions": "1200x675",
+      "wp_media_id": 1922,
+      "article": "",
+      "date_used": "2026-11-29T18:51:40",
+      "prompt": ""
+    },
+    {
+      "filename": "Spining-out-for-reference-2.webp",
+      "topic": "Spining out for reference (2)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1923,
+      "article": "",
+      "date_used": "2026-11-29T18:53:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Where-negative-space-does-the-real-work.webp",
+      "topic": "Where negative space does the real work",
+      "dimensions": "1200x675",
+      "wp_media_id": 1924,
+      "article": "",
+      "date_used": "2026-11-29T19:04:35",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-bedroom-wide-shot.webp",
+      "topic": "warm minimalist bedroom wide shot",
+      "dimensions": "1980x850",
+      "wp_media_id": 1926,
+      "article": "",
+      "date_used": "2026-11-29T19:21:28",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Warm-Minimalist-Bedroom-Blueprint.webp",
+      "topic": "The Warm Minimalist Bedroom Blueprint",
+      "dimensions": "1600x900",
+      "wp_media_id": 1929,
+      "article": "warm-minimalist-bedroom",
+      "date_used": "2026-11-30T19:58:14",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Warm-Minimalist-Bedroom-Blueprint-2.webp",
+      "topic": "The Warm Minimalist Bedroom Blueprint (2)",
+      "dimensions": "1200x675",
+      "wp_media_id": 1930,
+      "article": "",
+      "date_used": "2026-11-30T20:15:57",
+      "prompt": ""
+    },
+    {
+      "filename": "washed-linen-bedding-close-up-beige.webp",
+      "topic": "washed linen bedding close up beige",
+      "dimensions": "1200x675",
+      "wp_media_id": 1933,
+      "article": "",
+      "date_used": "2026-11-30T20:47:46",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-minimalist-bedroom-wood-dresser-empty-space.webp",
+      "topic": "warm minimalist bedroom wood dresser empty space",
+      "dimensions": "1200x675",
+      "wp_media_id": 1936,
+      "article": "",
+      "date_used": "2026-11-30T21:05:21",
+      "prompt": ""
+    },
+    {
+      "filename": "chunky-jute-rug-bedroom-hardwood-floor.webp",
+      "topic": "chunky jute rug bedroom hardwood floor",
+      "dimensions": "1200x675",
+      "wp_media_id": 1938,
+      "article": "",
+      "date_used": "2026-11-30T21:13:50",
+      "prompt": ""
+    },
+    {
+      "filename": "cozy-minimalist-bedroom-rug-beside-bed.webp",
+      "topic": "cozy minimalist bedroom rug beside bed",
+      "dimensions": "1200x675",
+      "wp_media_id": 1942,
+      "article": "",
+      "date_used": "2026-11-30T21:33:47",
+      "prompt": ""
+    },
+    {
+      "filename": "Underfoot-Warmth-Choosing-and-Placing-a-Warm-Minimalist-Bedroom-Rug.webp",
+      "topic": "Underfoot Warmth Choosing and Placing a Warm Minimalist Bedroom Rug",
+      "dimensions": "1600x900",
+      "wp_media_id": 1944,
+      "article": "warm-minimalist-bedroom-rug",
+      "date_used": "2026-11-30T21:50:56",
+      "prompt": ""
+    },
+    {
+      "filename": "Sizing-the-rug-around-the-bed.webp",
+      "topic": "Sizing the rug around the bed",
+      "dimensions": "1200x675",
+      "wp_media_id": 1945,
+      "article": "",
+      "date_used": "2026-11-30T22:06:36",
+      "prompt": ""
+    },
+    {
+      "filename": "asymmetrical-rug-placement-bedroom-wood-floor.webp",
+      "topic": "asymmetrical rug placement bedroom wood floor",
+      "dimensions": "1200x675",
+      "wp_media_id": 1948,
+      "article": "",
+      "date_used": "2026-11-30T22:24:08",
+      "prompt": ""
+    },
+    {
+      "filename": "thick-wool-rug-texture-close-up-beside-bed.webp",
+      "topic": "thick wool rug texture close up beside bed",
+      "dimensions": "1200x675",
+      "wp_media_id": 1951,
+      "article": "",
+      "date_used": "2026-11-30T22:32:00",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Nightstand-Edit-Small-Furniture-Fewer-Decisions.webp",
+      "topic": "The Nightstand Edit Small Furniture, Fewer Decisions",
+      "dimensions": "1200x675",
+      "wp_media_id": 1956,
+      "article": "",
+      "date_used": "2026-11-30T22:51:12",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Nightstand-Edit-Small-Furniture-Fewer-Decisions-2.webp",
+      "topic": "The Nightstand Edit Small Furniture, Fewer Decisions (2)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1958,
+      "article": "warm-minimalist-nightstand-styling",
+      "date_used": "2026-11-30T23:23:42",
+      "prompt": ""
+    },
+    {
+      "filename": "choosing-matching-vs-mismatched-nightstands.webp",
+      "topic": "choosing-matching-vs-mismatched-nightstands",
+      "dimensions": "1200x675",
+      "wp_media_id": 1959,
+      "article": "",
+      "date_used": "2026-12-01T19:17:58",
+      "prompt": ""
+    },
+    {
+      "filename": "choosing-matching-vs-mismatched-nightstands-1.webp",
+      "topic": "choosing-matching-vs-mismatched-nightstands",
+      "dimensions": "1200x675",
+      "wp_media_id": 1960,
+      "article": "",
+      "date_used": "2026-12-01T19:19:37",
+      "prompt": ""
+    },
+    {
+      "filename": "what-to-keep-off-the-nightstand-entirely.webp",
+      "topic": "what-to-keep-off-the-nightstand-entirely",
+      "dimensions": "1200x675",
+      "wp_media_id": 1962,
+      "article": "",
+      "date_used": "2026-12-01T19:53:00",
+      "prompt": ""
+    },
+    {
+      "filename": "indirect-warm-bedroom-ambient-lighting.webp",
+      "topic": "indirect-warm-bedroom-ambient-lighting",
+      "dimensions": "1200x675",
+      "wp_media_id": 1965,
+      "article": "",
+      "date_used": "2026-12-01T21:34:47",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Nightstand-Edit-Small-Furniture-Fewer-Decisions-2-1.webp",
+      "topic": "The Nightstand Edit Small Furniture, Fewer Decisions (2)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1966,
+      "article": "",
+      "date_used": "2026-12-01T21:35:27",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-71.webp",
+      "topic": "Sans titre (71)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1967,
+      "article": "",
+      "date_used": "2026-12-01T21:36:03",
+      "prompt": ""
+    },
+    {
+      "filename": "indirect-warm-bedroom-ambient-lighting-2.webp",
+      "topic": "indirect-warm-bedroom-ambient-lighting (2)",
+      "dimensions": "1600x900",
+      "wp_media_id": 1968,
+      "article": "warm-minimalist-bedroom-lighting",
+      "date_used": "2026-12-01T21:36:47",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-opaline-globe-bedside-lighting.webp",
+      "topic": "warm-opaline-globe-bedside-lighting",
+      "dimensions": "1200x675",
+      "wp_media_id": 1969,
+      "article": "",
+      "date_used": "2026-12-01T21:49:06",
+      "prompt": ""
+    },
+    {
+      "filename": "warm-bulb-temperature-and-bedside-placement.webp",
+      "topic": "warm-bulb-temperature-and-bedside-placement",
+      "dimensions": "1200x675",
+      "wp_media_id": 1971,
+      "article": "",
+      "date_used": "2026-12-02T20:24:54",
+      "prompt": ""
+    },
+    {
+      "filename": "low-hung-pendant-light-bedside-placement.webp",
+      "topic": "low-hung-pendant-light-bedside-placement",
+      "dimensions": "1200x675",
+      "wp_media_id": 1974,
+      "article": "",
+      "date_used": "2026-12-02T20:45:03",
+      "prompt": ""
+    },
+    {
+      "filename": "bedroom-sconce-lighting-mistake-cool-vs-warm-comparison.webp",
+      "topic": "bedroom-sconce-lighting-mistake-cool-vs-warm-comparison",
+      "dimensions": "1200x675",
+      "wp_media_id": 1977,
+      "article": "",
+      "date_used": "2026-12-02T21:02:18",
+      "prompt": ""
+    },
+    {
+      "filename": "layering-natural-bedding-warm-minimalist-bedroom.webp",
+      "topic": "layering-natural-bedding-warm-minimalist-bedroom",
+      "dimensions": "1600x900",
+      "wp_media_id": 1980,
+      "article": "",
+      "date_used": "2026-12-02T21:22:57",
+      "prompt": ""
+    },
+    {
+      "filename": "natural-layering-bedroom-without-tray.webp",
+      "topic": "natural-layering-bedroom-without-tray",
+      "dimensions": "1200x675",
+      "wp_media_id": 1982,
+      "article": "",
+      "date_used": "2026-12-02T21:59:26",
+      "prompt": ""
+    },
+    {
+      "filename": "washed-linen-sheets-close-up.webp",
+      "topic": "washed linen sheets close up",
+      "dimensions": "1200x675",
+      "wp_media_id": 1985,
+      "article": "",
+      "date_used": "2026-12-04T19:56:33",
+      "prompt": ""
+    },
+    {
+      "filename": "washed-linen-cotton-bedding-fiber-texture-closeup.webp",
+      "topic": "washed-linen-cotton-bedding-fiber-texture-closeup",
+      "dimensions": "1200x675",
+      "wp_media_id": 1987,
+      "article": "",
+      "date_used": "2026-12-04T19:59:22",
+      "prompt": ""
+    },
+    {
+      "filename": "finishing-layer-bedding-terracotta-throw-lumbar-pillow.webp",
+      "topic": "finishing-layer-bedding-terracotta-throw-lumbar-pillow",
+      "dimensions": "1200x675",
+      "wp_media_id": 1990,
+      "article": "",
+      "date_used": "2026-12-04T20:51:19",
+      "prompt": ""
+    },
+    {
+      "filename": "tonal-warm-neutral-bedding-terracotta-chocolate-pillows.webp",
+      "topic": "tonal-warm-neutral-bedding-terracotta-chocolate-pillows",
+      "dimensions": "1200x675",
+      "wp_media_id": 1992,
+      "article": "",
+      "date_used": "2026-12-04T21:05:31",
+      "prompt": ""
+    },
+    {
+      "filename": "architectural-oak-slat-headboard-warm-minimalist-bed.webp",
+      "topic": "architectural-oak-slat-headboard-warm-minimalist-bed",
+      "dimensions": "1600x900",
+      "wp_media_id": 1995,
+      "article": "warm-minimalist-headboard-ideas",
+      "date_used": "2026-12-04T21:37:22",
+      "prompt": ""
+    },
+    {
+      "filename": "oversized-oatmeal-boucle-upholstered-headboard-cozy-bed.webp",
+      "topic": "oversized-oatmeal-boucle-upholstered-headboard-cozy-bed",
+      "dimensions": "1376x768",
+      "wp_media_id": 1996,
+      "article": "",
+      "date_used": "2026-12-04T21:42:23",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Living-Room-Cozy-Sofa-Corner-and-Potted-Plant.webp",
+      "topic": "Warm Minimalist Living Room Cozy Sofa Corner and Potted Plant",
+      "dimensions": "1200x675",
+      "wp_media_id": 2007,
+      "article": "",
+      "date_used": "2026-12-06T16:58:14",
+      "prompt": ""
+    },
+    {
+      "filename": "jayda-anderson-dupe-1-scaled.jpeg",
+      "topic": "jayda-anderson-dupe (1)",
+      "dimensions": "1920x2560",
+      "wp_media_id": 2009,
+      "article": "",
+      "date_used": "2026-12-06T18:12:53",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Kitchen-Banner-—-Taupe-Cabinets-and-Central-Island.webp",
+      "topic": "Warm Minimalist Kitchen Banner — Taupe Cabinets and Central Island",
+      "dimensions": "1980x850",
+      "wp_media_id": 2029,
+      "article": "",
+      "date_used": "2026-12-06T21:10:34",
+      "prompt": ""
+    },
+    {
+      "filename": "sofa-statement-piece.webp.webp",
+      "topic": "sofa-statement-piece.webp",
+      "dimensions": "1200x675",
+      "wp_media_id": 2034,
+      "article": "",
+      "date_used": "2026-12-06T23:28:32",
+      "prompt": ""
+    },
+    {
+      "filename": "Rugs-and-natural-materials-underfoot.webp",
+      "topic": "Rugs and natural materials underfoot",
+      "dimensions": "1200x675",
+      "wp_media_id": 2036,
+      "article": "",
+      "date_used": "2026-12-06T23:38:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-90-1.webp",
+      "topic": "Sans titre (90) (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 2038,
+      "article": "",
+      "date_used": "2026-12-07T19:46:53",
+      "prompt": ""
+    },
+    {
+      "filename": "Rugs-and-natural-materials-underfoot-1.webp",
+      "topic": "Rugs and natural materials underfoot",
+      "dimensions": "1200x675",
+      "wp_media_id": 2039,
+      "article": "",
+      "date_used": "2026-12-07T19:48:12",
+      "prompt": ""
+    },
+    {
+      "filename": "Shelving-and-Storage-Without-Visual-Clutter.webp",
+      "topic": "Shelving and Storage Without Visual Clutter",
+      "dimensions": "1200x675",
+      "wp_media_id": 2041,
+      "article": "",
+      "date_used": "2026-12-07T19:53:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Kitchen-Dining-Room-Makeover-Ideas.webp",
+      "topic": "Kitchen & Dining Room Makeover Ideas",
+      "dimensions": "1920x850",
+      "wp_media_id": 2044,
+      "article": "",
+      "date_used": "2026-12-07T20:21:20",
+      "prompt": ""
+    },
+    {
+      "filename": "matching-vs-mismatched-nightstands-warm-minimalist-bedroom.webp",
+      "topic": "matching-vs-mismatched-nightstands-warm-minimalist-bedroom",
+      "dimensions": "1200x675",
+      "wp_media_id": 2051,
+      "article": "",
+      "date_used": "2026-12-07T21:38:09",
+      "prompt": ""
+    },
+    {
+      "filename": "Choosing-Matching-Versus-Mismatched-Nightstands.webp",
+      "topic": "Choosing Matching Versus Mismatched Nightstands",
+      "dimensions": "1200x675",
+      "wp_media_id": 2053,
+      "article": "",
+      "date_used": "2026-12-07T21:39:40",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Kitchen-Design-Guide.webp",
+      "topic": "Warm Minimalist Kitchen Design Guide",
+      "dimensions": "1600x900",
+      "wp_media_id": 2056,
+      "article": "",
+      "date_used": "2026-12-07T22:32:06",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Kitchen-Evening-Lighting-Layout.webp",
+      "topic": "Warm Minimalist Kitchen Evening Lighting & Layout",
+      "dimensions": "1200x675",
+      "wp_media_id": 2058,
+      "article": "",
+      "date_used": "2026-12-07T22:43:08",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Kitchen-Cabinetry-Hardware-Details.webp",
+      "topic": "Warm Minimalist Kitchen Cabinetry & Hardware Details",
+      "dimensions": "1200x675",
+      "wp_media_id": 2062,
+      "article": "",
+      "date_used": "2026-12-07T23:05:50",
+      "prompt": ""
+    },
+    {
+      "filename": "Day-and-Night-Kitchen-Lighting-Ideas.webp",
+      "topic": "Day and Night Kitchen Lighting Ideas",
+      "dimensions": "1200x675",
+      "wp_media_id": 2064,
+      "article": "",
+      "date_used": "2026-12-07T23:13:33",
+      "prompt": ""
+    },
+    {
+      "filename": "sculptural-travertine-kitchen-island-anchor.webp",
+      "topic": "sculptural-travertine-kitchen-island-anchor",
+      "dimensions": "1200x675",
+      "wp_media_id": 2068,
+      "article": "",
+      "date_used": "2026-12-07T23:20:43",
+      "prompt": ""
+    },
+    {
+      "filename": "Warm-Minimalist-Kitchen-Shelving-Pantry-Styling.webp",
+      "topic": "Warm Minimalist Kitchen Shelving & Pantry Styling",
+      "dimensions": "1600x900",
+      "wp_media_id": 2070,
+      "article": "",
+      "date_used": "2026-12-07T23:32:30",
+      "prompt": ""
+    },
+    {
+      "filename": "Open-Shelving-Without-the-Clutter-in-a-Warm-Minimalist-Kitchen.webp",
+      "topic": "Open Shelving Without the Clutter in a Warm Minimalist Kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2071,
+      "article": "",
+      "date_used": "2026-12-07T23:41:38",
+      "prompt": ""
+    },
+    {
+      "filename": "The-Three-Object-Rule-for-Open-Shelving.png",
+      "topic": "The Three-Object Rule for Open Shelving",
+      "dimensions": "1200x675",
+      "wp_media_id": 2074,
+      "article": "",
+      "date_used": "2026-12-07T23:48:36",
+      "prompt": ""
+    },
+    {
+      "filename": "Materials-That-Repeat-Throughout-a-Cohesive-Kitchen.webp",
+      "topic": "Materials That Repeat Throughout a Cohesive Kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2078,
+      "article": "",
+      "date_used": "2026-12-07T23:56:58",
+      "prompt": ""
+    },
+    {
+      "filename": "Materials-That-Repeat-Throughout-a-Cohesive-Kitchen-2.webp",
+      "topic": "Materials That Repeat Throughout a Cohesive Kitchen (2)",
+      "dimensions": "1376x768",
+      "wp_media_id": 2079,
+      "article": "",
+      "date_used": "2026-12-08T00:03:45",
+      "prompt": ""
+    },
+    {
+      "filename": "Kitchen-Drawer-Organization-That-Supports-the-Whole-System.webp",
+      "topic": "Kitchen Drawer Organization That Supports the Whole System",
+      "dimensions": "1200x675",
+      "wp_media_id": 2082,
+      "article": "",
+      "date_used": "2026-12-08T00:16:31",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-2026-12-08T190047.284.webp",
+      "topic": "Warm Veined Marble Countertops and Backsplash in a Minimalist Kitchen",
+      "dimensions": "1600x900",
+      "wp_media_id": 2084,
+      "article": "",
+      "date_used": "2026-12-08T19:09:41",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-2026-12-08T193008.443-1.webp",
+      "topic": "Sans titre - 2026-12-08T193008.443 (1)",
+      "dimensions": "1200x675",
+      "wp_media_id": 2085,
+      "article": "",
+      "date_used": "2026-12-08T19:34:49",
+      "prompt": ""
+    },
+    {
+      "filename": "Veined-Stone-Countertops-and-Backsplash-with-Sage-Green-Cabinetry.webp",
+      "topic": "Veined Stone Countertops and Backsplash with Sage Green Cabinetry",
+      "dimensions": "1200x675",
+      "wp_media_id": 2086,
+      "article": "",
+      "date_used": "2026-12-08T19:36:16",
+      "prompt": ""
+    },
+    {
+      "filename": "Veined-Stone-Countertops-and-Backsplash-with-Sage-Green-Cabinetry-1.webp",
+      "topic": "Veined Stone Countertops and Backsplash with Sage Green Cabinetry",
+      "dimensions": "1200x675",
+      "wp_media_id": 2089,
+      "article": "",
+      "date_used": "2026-12-08T19:48:05",
+      "prompt": ""
+    },
+    {
+      "filename": "Veined-Stone-Countertops-and-Backsplash-with-Sage-Green-Cabinetry-2.webp",
+      "topic": "Veined Stone Countertops and Backsplash with Sage Green Cabinetry",
+      "dimensions": "1200x675",
+      "wp_media_id": 2090,
+      "article": "",
+      "date_used": "2026-12-08T19:52:05",
+      "prompt": ""
+    },
+    {
+      "filename": "Sans-titre-2026-12-08T190047.284-1.webp",
+      "topic": "Sans titre - 2026-12-08T190047.284 (1)",
+      "dimensions": "1600x900",
+      "wp_media_id": 2091,
+      "article": "",
+      "date_used": "2026-12-08T19:56:29",
+      "prompt": ""
+    },
+    {
+      "filename": "Pierre-naturelle-ou-quartz-_-le-duel-des-comptoirs-2-1.webp",
+      "topic": "Pierre naturelle ou quartz _ le duel des comptoirs (2) (1)",
+      "dimensions": "1672x941",
+      "wp_media_id": 2092,
+      "article": "",
+      "date_used": "2026-12-08T19:57:00",
+      "prompt": ""
+    },
+    {
+      "filename": "Marble-Subway-Tile-Backsplash-and-Stone-Countertop-in-a-Warm-Kitchen.webp",
+      "topic": "Marble Subway Tile Backsplash and Stone Countertop in a Warm Kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2095,
+      "article": "",
+      "date_used": "2026-12-08T20:51:50",
+      "prompt": ""
+    },
+    {
+      "filename": "Honed-Stone-Countertop-Edge-Profile-in-a-Warm-Minimalist-Kitchen.png",
+      "topic": "Honed Stone Countertop Edge Profile in a Warm Minimalist Kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2097,
+      "article": "",
+      "date_used": "2026-12-08T20:59:21",
+      "prompt": ""
+    },
+    {
+      "filename": "Triptych-of-Warm-Minimalist-Living-Room-Material-Swatches-and-Kitchen-1.webp",
+      "topic": "Triptych of Warm Minimalist Living Room, Material Swatches, and Kitchen (1)",
+      "dimensions": "1920x850",
+      "wp_media_id": 2101,
+      "article": "",
+      "date_used": "2026-12-08T22:04:56",
+      "prompt": ""
+    }
+  ]
+}

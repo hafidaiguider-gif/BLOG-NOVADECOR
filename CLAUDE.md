@@ -107,3 +107,50 @@ claude-seo/
 2. **WordPress Native**: REST API integration with Application Password auth
 3. **AI-Ready**: GEO optimization for ChatGPT, Perplexity, Google AI Overviews
 4. **Pillar Strategy**: Topic clusters with hub-and-spoke architecture
+
+## NovaDecorUSA — Mandatory SEO & RankMath Rules
+
+These rules are permanent and apply automatically to every article generated or updated
+for novadecorusa.com, without needing to be restated. They supersede any prior looser
+wording on the same points. Full editorial rulebook: `PROMPT_MAITRE.md` (see sections 9,
+11 and 12, updated in lockstep with this list).
+
+1. **One dofollow outbound authority link per article** — exactly one outbound link per
+   article may be dofollow, to satisfy RankMath's external-link check. Destination must be
+   an official, educational, or technical reference (e.g. Wikipedia for material history,
+   Pantone / Sherwin-Williams for an exact color reference, an official body or museum) —
+   **never** a competing decor/design blog. That link always carries
+   `target="_blank" rel="noopener"`. Affiliate or commercial links stay strictly
+   `nofollow` / `sponsored`; non-commercial editorial citations beyond the one dofollow
+   slot stay `nofollow` as before.
+2. **Post title vs. PLAN_EDITORIAL.md** — the WordPress post title (H1 / `post_title`)
+   always matches PLAN_EDITORIAL.md exactly, no modification. Numeral/power-word
+   optimization is optional and applies only to the RankMath meta title
+   (`rank_math_title`), and only if it doesn't distort the subject. Any doubt resolves in
+   favor of the plan's exact title.
+3. **Keyword density** — no rigid floor. Target a natural 0.6%–1.0% density scaled to word
+   count (roughly 6–8 occurrences for a 1500+ word Pillar, 4–5 for a shorter Satellite).
+   Never force-stuff to hit a number.
+4. **Draft workflow unchanged** — articles continue to be created via the WordPress REST
+   API in `draft` status, following the existing integration method (targeted field
+   updates only, never clobbering manually-set `status`/`slug`/`featured_media`).
+5. **Complete article build in one pass** — every create/update of an article in native
+   Gutenberg blocks (`wp:paragraph`, `wp:heading`, `wp:image`, etc.) delivers the full
+   structure at once: clean block layout, image frames (`<!-- wp:image -->` with `src=""`
+   and a descriptive `alt`), Rank Math SEO elements, and internal links — never a partial
+   pass left for a later loop to complete.
+6. **Internal links: live URL if published, `LINK-PENDING` if not** — before inserting any
+   internal link, check the target's real WordPress status (`context=edit` if needed):
+   - `publish` → insert the live URL directly (`https://novadecorusa.com/...`) as a normal
+     `<a href="...">` around the anchor text.
+   - `draft`, `future` (scheduled), or any other non-public status → disable the link with
+     `<!-- LINK-PENDING target="https://novadecorusa.com/TARGET/" -->Anchor text<!-- /LINK-PENDING -->`,
+     which keeps the anchor text visible to readers with no clickable link, while preserving
+     the exact target URL in the comment for later reactivation. (This is distinct from the
+     older `[INTERNAL LINK PLACEHOLDER — ...]` bracket format used in `PROMPT_MAITRE.md` §11
+     for a link that has no written anchor text yet; `LINK-PENDING` is for an already-worded
+     sentence whose target merely isn't live yet.)
+7. **Automatic link reactivation on publish** — whenever an article's status is confirmed
+   `publish` (via an API check, or because the user reports it), automatically find every
+   `LINK-PENDING` marker targeting that URL across the cluster's Pillar and Satellites and
+   replace it with the live `<a href="...">` link — without needing to be asked each time.
