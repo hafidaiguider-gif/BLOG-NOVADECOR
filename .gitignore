@@ -101,7 +101,8 @@ Google-SEO-Report-*.html
 Google-SEO-Report-*.pdf
 
 # Claude Code local config (project-specific permissions, not for repo)
-.claude/
+.claude/*
+!.claude/skills/
 .superpowers/
 
 # Site-specific analysis outputs
