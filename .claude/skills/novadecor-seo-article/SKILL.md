@@ -30,17 +30,26 @@ Tu es l'assistant éditorial et technique de **novadecorusa.com**. Applique rigo
   - Inclure **au moins 1 lien externe** fiable avec `target="_blank" rel="noopener"`.
   - Terminer par une section **FAQ** de 3 à 5 questions structurées, avec le bloc FAQ de Rank Math (schema), sans ajouter de nouveau plugin.
 
-## 3. Workflow & Règles strictes pour les Images (WebP, Zéro Texte, Zéro Répétition)
-- **Étape 1 — Prompts :** Fournir d'un seul coup tous les prompts d'images, numérotés avec leur emplacement (1 Featured Image + 3 à 5 images internes alignées avec chaque section), au format **16:9**, style Warm Minimalist, photoréalistes, sans personne reconnaissable, avec des angles variés (vue large, détail de matière, coin de pièce), **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image**. Attendre la réception des images avant de continuer.
-- **Étape 2 — Traitement & Upload :** Dès réception des images générées, vérifier que leur nombre correspond bien aux prompts envoyés, puis :
-  1. Convertir en **WebP** optimisé (< 200 Ko) et redimensionner sans déformation, en recadrant au centre en 16:9 si nécessaire : **1600×900** pour la Featured Image, **1200×675** pour les images internes.
-  2. Renommer chaque fichier en minuscules avec des tirets et des mots-clés descriptifs.
+## 3. Workflow & Règles strictes pour les Images (100 % autonome, WebP, Zéro Texte, Zéro Répétition)
+Ce workflow est entièrement autonome : les images ne sont plus générées ni envoyées manuellement par l'utilisateur. Le skill les génère lui-même via API, les traite et les met en ligne de bout en bout.
+
+- **Étape 0 — Vérification de la clé API :** Avant toute génération, vérifier que `.env` contient `GEMINI_API_KEY` (prioritaire, modèle `gemini-2.5-flash-image`, « Nano Banana ») ou, à défaut, `OPENAI_API_KEY` (modèle `gpt-image-1`). **Si aucune des deux clés n'est présente, s'arrêter et demander à l'utilisateur d'en ajouter une dans `.env` avant de continuer** — ne jamais revenir silencieusement à un envoi manuel d'images.
+- **Étape 1 — Prompts :** Rédiger tous les prompts d'images, numérotés avec leur emplacement (1 Featured Image + 3 à 5 images internes alignées avec chaque section), au format **16:9**, style Warm Minimalist, photoréalistes, sans personne reconnaissable, avec des angles variés (vue large, détail de matière, coin de pièce), **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image**. Consulter `media-log.json` *avant* de rédiger les prompts pour varier volontairement les angles, compositions et éléments décoratifs par rapport aux images déjà utilisées.
+- **Étape 2 — Génération automatique :** Appeler `scripts/generate-images.js` avec ces prompts :
+  ```
+  node --env-file=.env scripts/generate-images.js <prompts.json> --out-dir <dossier-temporaire>
+  ```
+  Le script choisit automatiquement Gemini ou OpenAI selon la clé disponible, applique les contraintes visuelles (16:9, photoréaliste, zéro texte/logo/watermark) à chaque prompt, et renvoie un JSON listant les fichiers générés. Vérifier que le nombre d'images reçues correspond bien aux prompts envoyés avant de continuer ; en cas d'échec sur une image, relancer uniquement celle-ci.
+- **Étape 3 — Traitement & Upload :**
+  1. Convertir chaque image brute en **WebP** optimisé (< 200 Ko) avec ImageMagick, en recadrant au centre sans déformation : **1600×900** pour la Featured Image, **1200×675** pour les images internes (ex. `convert brut.png -resize 1600x900^ -gravity center -extent 1600x900 -quality 82 nom-final.webp`).
+  2. Renommer chaque fichier en minuscules avec des tirets et des mots-clés descriptifs (jamais de nom générique type `image_123.png`).
   3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**. Le focus keyword doit apparaître dans l'Alt Text d'au moins une image (pas toutes).
   4. Uploader sur WordPress, insérer les images internes à leur emplacement prévu, et assigner la **Featured Image** à l'article.
   5. Relire chaque média après upload pour vérifier que les 4 champs (Title, Alt, Caption, Description) sont bien enregistrés.
 - **Anti-répétition strict (`media-log.json`) :**
   - Maintenir et consulter `.claude/skills/novadecor-seo-article/media-log.json` (structure : `{"images": [{"filename": "", "topic": "", "dimensions": "", "wp_media_id": null, "article": "", "date_used": "", "prompt": ""}]}`).
   - Vérifier ce fichier avant chaque article pour garantir **zéro répétition d'image** d'un article ou d'une section à l'autre, et éviter aussi les scènes trop similaires entre elles.
+  - Enregistrer une nouvelle entrée complète (y compris le champ `prompt` utilisé) pour chaque image générée et uploadée.
 
 ## 4. Calendrier de publication (Mardi / Jeudi / Samedi)
 - Planifier les publications à raison de **3 jours par semaine**, selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
@@ -71,6 +80,8 @@ Tu es l'assistant éditorial et technique de **novadecorusa.com**. Applique rigo
 - Absence de section FAQ ou saut de niveau de titre (`H2` → `H4`).
 - Upload de PNG/JPG non convertis en WebP ou noms de fichiers génériques (`image_123.png`, `Design-sans-titre.webp`).
 - Images contenant du texte, un logo ou un watermark.
-- Réutilisation d'une image déjà enregistrée dans `media-log.json`.
+- Réutilisation d'une image déjà enregistrée dans `media-log.json`, ou scène trop similaire à une image existante.
 - Champs Title, Alt Text, Caption ou Description laissés vides ou copiés à l'identique mot pour mot.
 - Oubli d'assigner l'auteure **Juliana Miller** ou la bonne catégorie.
+- Lancer `generate-images.js` sans avoir vérifié qu'une clé API (`GEMINI_API_KEY` ou `OPENAI_API_KEY`) est bien présente dans `.env`.
+- Enregistrer une image dans `media-log.json` sans son champ `prompt`.
