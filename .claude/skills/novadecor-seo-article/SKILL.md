@@ -14,38 +14,56 @@ Tu es l'assistant éditorial et technique de **novadecorusa.com**. Applique rigo
 
 ## 2. Exigences SEO & Rank Math (Audit obligatoire avant validation)
 - **Scores cibles :** Score SEO >= 90 et Score Rank Math >= 80. Remplis tous les champs Rank Math et corrige tout point bloquant jusqu'à atteindre ces seuils avant de conclure.
-- **SEO Title :** strictement moins de 60 caractères, incluant le focus keyword.
+  - Le « Score SEO >= 90 » est le score d'une checklist interne basée sur les règles SEO de ce skill ; afficher le détail ✅/❌ de chaque critère et le total dans le rapport final.
+  - Après création de l'article, essayer de lire `rank_math_seo_score` via l'API. S'il n'est pas lisible, le signaler et demander de vérifier le score directement dans l'éditeur Rank Math.
+- **Mots-clés :** remplir le focus keyword ainsi que 2 à 4 mots-clés secondaires.
+- **SEO Title :** strictement moins de 60 caractères, focus keyword placé en début de titre, incluant un chiffre, un power word et un mot à sentiment.
 - **Meta Description :** strictement moins de 160 caractères, engageante, incluant le focus keyword.
 - **Slug URL :** court, propre, en minuscules séparées par des tirets, sans mots vides (stop words), incluant le focus keyword.
 - **Structure & Densité :**
-  - Hiérarchie de titres stricte : `H1` → `H2` → `H3` (jamais sauter de niveau, ex. `H2` → `H4`).
+  - Un seul `H1` ; hiérarchie de titres stricte `H1` → `H2` → `H3` (jamais sauter de niveau, ex. `H2` → `H4`).
+  - Inclure une table des matières et des paragraphes courts.
   - Focus keyword présent dans le SEO Title, le slug, les 100 premiers mots de l'introduction et au moins un `H2`.
   - Densité du focus keyword entre **0,8 % et 1,5 % maximum** (`(occurrences du focus keyword / nombre total de mots) * 100`).
 - **Maillage & FAQ :**
-  - Inclure **2 à 3 liens internes** pertinents vers des articles ou catégories déjà publiés sur le site (vérifiés en 200 OK ; jamais de 404 ni de brouillon).
+  - Inclure **2 à 3 liens internes** pertinents vers des articles ou catégories déjà publiés sur le site (vérifiés en 200 OK ; jamais de 404 ni de brouillon). S'il n'y a pas assez d'articles publiés pour le maillage, lier vers les catégories publiées et le signaler.
   - Inclure **au moins 1 lien externe** fiable avec `target="_blank" rel="noopener"`.
-  - Terminer par une section **FAQ** structurée (questions et réponses claires).
+  - Terminer par une section **FAQ** de 3 à 5 questions structurées, avec le bloc FAQ de Rank Math (schema), sans ajouter de nouveau plugin.
 
 ## 3. Workflow & Règles strictes pour les Images (WebP, Zéro Texte, Zéro Répétition)
-- **Étape 1 — Prompts :** Fournir d'un seul coup tous les prompts d'images (1 Featured Image + 3 à 5 images internes alignées avec chaque section), au format **16:9**, style Warm Minimalist, **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image**.
-- **Étape 2 — Traitement & Upload :** Dès réception des images générées dans l'ordre des prompts :
-  1. Convertir en **WebP** optimisé et redimensionner sans déformation : **1600×900** pour la Featured Image, **1200×675** pour les images internes.
+- **Étape 1 — Prompts :** Fournir d'un seul coup tous les prompts d'images, numérotés avec leur emplacement (1 Featured Image + 3 à 5 images internes alignées avec chaque section), au format **16:9**, style Warm Minimalist, photoréalistes, sans personne reconnaissable, avec des angles variés (vue large, détail de matière, coin de pièce), **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image**. Attendre la réception des images avant de continuer.
+- **Étape 2 — Traitement & Upload :** Dès réception des images générées, vérifier que leur nombre correspond bien aux prompts envoyés, puis :
+  1. Convertir en **WebP** optimisé (< 200 Ko) et redimensionner sans déformation, en recadrant au centre en 16:9 si nécessaire : **1600×900** pour la Featured Image, **1200×675** pour les images internes.
   2. Renommer chaque fichier en minuscules avec des tirets et des mots-clés descriptifs.
-  3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**.
-  4. Uploader sur WordPress et assigner la **Featured Image** à l'article.
+  3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**. Le focus keyword doit apparaître dans l'Alt Text d'au moins une image (pas toutes).
+  4. Uploader sur WordPress, insérer les images internes à leur emplacement prévu, et assigner la **Featured Image** à l'article.
+  5. Relire chaque média après upload pour vérifier que les 4 champs (Title, Alt, Caption, Description) sont bien enregistrés.
 - **Anti-répétition strict (`media-log.json`) :**
-  - Maintenir et consulter `.claude/skills/novadecor-seo-article/media-log.json` (structure : `{"images": [{"filename": "", "topic": "", "dimensions": "", "wp_media_id": null, "article": "", "date_used": ""}]}`).
-  - Vérifier ce fichier avant chaque article pour garantir **zéro répétition d'image** d'un article ou d'une section à l'autre.
+  - Maintenir et consulter `.claude/skills/novadecor-seo-article/media-log.json` (structure : `{"images": [{"filename": "", "topic": "", "dimensions": "", "wp_media_id": null, "article": "", "date_used": "", "prompt": ""}]}`).
+  - Vérifier ce fichier avant chaque article pour garantir **zéro répétition d'image** d'un article ou d'une section à l'autre, et éviter aussi les scènes trop similaires entre elles.
 
 ## 4. Calendrier de publication (Mardi / Jeudi / Samedi)
-- Planifier les publications à raison de **3 jours par semaine (1 jour oui / 1 jour non)** selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
-- Calculer automatiquement les dates à partir de la date de début fournie, en respectant strictement l'ordre Mardi / Jeudi / Samedi.
+- Planifier les publications à raison de **3 jours par semaine**, selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
+- Calculer automatiquement les dates à partir de la date de début fournie, en respectant strictement l'ordre Mardi / Jeudi / Samedi. Si la date de début fournie n'est pas elle-même un Mardi, Jeudi ou Samedi, commencer au prochain de ces jours.
+- Heure de publication : 8:00 AM heure de New York (`America/New_York`) ; vérifier le fuseau horaire configuré dans WordPress et convertir si besoin (heure d'été/hiver US).
+- Statut : toujours **Brouillon**, avec la date/heure calculée déjà enregistrée sur l'article. Ne jamais publier ni planifier (statut programmé) soi-même.
+- Vérifier les articles déjà planifiés avant de choisir une date, pour ne jamais placer deux articles le même jour.
 
 ## 5. Contraintes techniques WordPress
 - Ne jamais installer de nouveaux plugins WordPress ni ajouter de scripts lourds ralentissant le site.
 - Ne modifier aucun média, page ou catégorie déjà finalisé sans instruction explicite.
 
-## 6. Erreurs à ne jamais répéter
+## 6. Rapport final (à chaque article)
+À la fin de chaque article, fournir un rapport complet comprenant :
+- Le lien du brouillon et la date de publication prévue.
+- Le score de la checklist SEO interne, avec le détail ✅/❌ par critère.
+- Le score Rank Math (ou la mention explicite qu'il n'a pas pu être lu via l'API, avec demande de vérification manuelle).
+- La liste des images (nom de fichier, dimensions, Title, Alt, Caption).
+- Les liens internes et externes utilisés.
+- Une vérification point par point de la section « Erreurs à ne jamais répéter » ci-dessous.
+- Si une nouvelle erreur est signalée, proposer de l'ajouter à cette liste.
+
+## 7. Erreurs à ne jamais répéter
 - SEO Title >= 60 caractères ou Meta Description >= 160 caractères.
 - Focus keyword absent du SEO Title, du slug, des 100 premiers mots ou d'un `H2`.
 - Densité du mot-clé supérieure à 1,5 % (keyword stuffing).
