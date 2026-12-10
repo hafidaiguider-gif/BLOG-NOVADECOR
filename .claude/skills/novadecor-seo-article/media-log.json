@@ -866,7 +866,7 @@
     },
     {
       "filename": "Sans-titre-Presentation-6.webp",
-      "topic": "Sans titre (Présentation) (6)",
+      "topic": "Sans titre (Pr\u00e9sentation) (6)",
       "dimensions": "1920x1080",
       "wp_media_id": 1066,
       "article": "",
@@ -2270,7 +2270,7 @@
     },
     {
       "filename": "Oatmeal-Boucle-Statement-Sofa-Anchoring-a-Warm-Minimalist-Living-Room-scaled.webp",
-      "topic": "Oatmeal Bouclé Statement Sofa Anchoring a Warm Minimalist Living Room",
+      "topic": "Oatmeal Boucl\u00e9 Statement Sofa Anchoring a Warm Minimalist Living Room",
       "dimensions": "2560x1429",
       "wp_media_id": 1810,
       "article": "",
@@ -2288,7 +2288,7 @@
     },
     {
       "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up.webp",
-      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up",
+      "topic": "Deep Terracotta Wool Boucl\u00e9 Sofa Fabric Texture Close-Up",
       "dimensions": "1200x675",
       "wp_media_id": 1815,
       "article": "",
@@ -2297,7 +2297,7 @@
     },
     {
       "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up-2.webp",
-      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up (2)",
+      "topic": "Deep Terracotta Wool Boucl\u00e9 Sofa Fabric Texture Close-Up (2)",
       "dimensions": "1200x675",
       "wp_media_id": 1817,
       "article": "",
@@ -2306,7 +2306,7 @@
     },
     {
       "filename": "Quiet-Warm-Minimalist-Reading-Corner-with-Boucle-Armchair-and-Side-Table.webp",
-      "topic": "Quiet Warm Minimalist Reading Corner with Bouclé Armchair and Side Table",
+      "topic": "Quiet Warm Minimalist Reading Corner with Boucl\u00e9 Armchair and Side Table",
       "dimensions": "1200x675",
       "wp_media_id": 1819,
       "article": "",
@@ -2836,8 +2836,8 @@
       "prompt": ""
     },
     {
-      "filename": "Warm-Minimalist-Kitchen-Banner-—-Taupe-Cabinets-and-Central-Island.webp",
-      "topic": "Warm Minimalist Kitchen Banner — Taupe Cabinets and Central Island",
+      "filename": "Warm-Minimalist-Kitchen-Banner-\u2014-Taupe-Cabinets-and-Central-Island.webp",
+      "topic": "Warm Minimalist Kitchen Banner \u2014 Taupe Cabinets and Central Island",
       "dimensions": "1980x850",
       "wp_media_id": 2029,
       "article": "",
@@ -3104,6 +3104,51 @@
       "article": "",
       "date_used": "2026-12-08T22:04:56",
       "prompt": ""
+    },
+    {
+      "filename": "featured.webp",
+      "topic": "warm minimalist entryway hero: console, round mirror, bench",
+      "dimensions": "1600x900",
+      "wp_media_id": 2108,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-10",
+      "prompt": "query:entryway console table mirror neutral (Pixabay #10443602 by FREEDOM_Ai_Studio), harmonized to warm minimalist palette"
+    },
+    {
+      "filename": "wall-console-detail.webp",
+      "topic": "entryway bench and woven basket beside mirrored wardrobe doors",
+      "dimensions": "1200x675",
+      "wp_media_id": 2109,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-10",
+      "prompt": "query:entryway bench wood wall minimalist (Pixabay #8428460 by 23555986), harmonized to warm minimalist palette"
+    },
+    {
+      "filename": "console-styling-detail.webp",
+      "topic": "entryway hallway with round mirror, slim console, and small bench",
+      "dimensions": "1200x675",
+      "wp_media_id": 2110,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-10",
+      "prompt": "query:entryway console table decor styled neutral (Pixabay #8896530 by 23555986), harmonized to warm minimalist palette"
+    },
+    {
+      "filename": "storage-hooks-basket.webp",
+      "topic": "entryway wall hooks above drawer cabinet, walk-in closet beyond",
+      "dimensions": "1200x675",
+      "wp_media_id": 2111,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-10",
+      "prompt": "query:entryway bench storage basket (Pixabay #1230271 by ales_kartal), harmonized to warm minimalist palette"
+    },
+    {
+      "filename": "mirror-lighting-evening.webp",
+      "topic": "round mirror above white console with runner rug",
+      "dimensions": "1200x675",
+      "wp_media_id": 2112,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-10",
+      "prompt": "query:entryway hallway mirror cabinet (Pixabay #8896571 by 23555986), harmonized to warm minimalist palette"
     }
   ]
 }
