@@ -31,17 +31,20 @@ Tu es l'assistant éditorial et technique de **novadecorusa.com**. Applique rigo
   - Terminer par une section **FAQ** de 3 à 5 questions structurées, avec le bloc FAQ de Rank Math (schema), sans ajouter de nouveau plugin.
 
 ## 3. Workflow & Règles strictes pour les Images (100 % autonome, WebP, Zéro Texte, Zéro Répétition)
-Ce workflow est entièrement autonome : les images ne sont plus générées ni envoyées manuellement par l'utilisateur. Le skill les génère lui-même via API, les traite et les met en ligne de bout en bout.
+Ce workflow est entièrement autonome : les images ne sont plus générées ni envoyées manuellement par l'utilisateur. Le skill les récupère/génère lui-même via API, les traite et les met en ligne de bout en bout.
 
-- **Étape 0 — Vérification de la clé API :** Avant toute génération, vérifier que `.env` contient `GEMINI_API_KEY` (prioritaire, modèle `gemini-2.5-flash-image`, « Nano Banana ») ou, à défaut, `OPENAI_API_KEY` (modèle `gpt-image-1`). **Si aucune des deux clés n'est présente, s'arrêter et demander à l'utilisateur d'en ajouter une dans `.env` avant de continuer** — ne jamais revenir silencieusement à un envoi manuel d'images.
-- **Étape 1 — Prompts :** Rédiger tous les prompts d'images, numérotés avec leur emplacement (1 Featured Image + 3 à 5 images internes alignées avec chaque section), au format **16:9**, style Warm Minimalist, photoréalistes, sans personne reconnaissable, avec des angles variés (vue large, détail de matière, coin de pièce), **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image**. Consulter `media-log.json` *avant* de rédiger les prompts pour varier volontairement les angles, compositions et éléments décoratifs par rapport aux images déjà utilisées.
-- **Étape 2 — Génération automatique :** Appeler `scripts/generate-images.js` avec ces prompts :
+- **Étape 0 — Vérification de la clé API :** Avant toute génération, vérifier dans `.env`, dans cet ordre de priorité : `GEMINI_API_KEY` (modèle `gemini-2.5-flash-image`, « Nano Banana »), puis `OPENAI_API_KEY` (modèle `gpt-image-1`), puis `PIXABAY_API_KEY` (photos stock réelles via l'API Pixabay). **Si aucune des trois clés n'est présente, s'arrêter et demander à l'utilisateur d'en ajouter une dans `.env` avant de continuer** — ne jamais revenir silencieusement à un envoi manuel d'images.
+- **Étape 1 — Prompts / Requêtes :** Rédiger, pour chaque image (1 Featured Image + 3 à 5 images internes alignées avec chaque section), un repère numéroté + emplacement, et :
+  - pour Gemini/OpenAI : un `prompt` de génération au format **16:9**, style Warm Minimalist, photoréaliste, sans personne reconnaissable, avec des angles variés (vue large, détail de matière, coin de pièce), **sans aucun texte, logo, watermark ou étiquette incrusté sur l'image** ;
+  - pour Pixabay : une `query` de recherche en anglais ciblant une scène Warm Minimalist plausible (ex. `"entryway console table neutral"`), sachant que Pixabay ne garantit pas une image sans texte ni watermark — un contrôle visuel reste obligatoire à l'étape 3.
+  Consulter `media-log.json` *avant* de rédiger les prompts/requêtes pour varier volontairement les angles, compositions et éléments décoratifs par rapport aux images déjà utilisées.
+- **Étape 2 — Génération/Récupération + traitement automatique (non-skippable) :** Appeler `scripts/generate-images.js` avec ces prompts/requêtes :
   ```
   node --env-file=.env scripts/generate-images.js <prompts.json> --out-dir <dossier-temporaire>
   ```
-  Le script choisit automatiquement Gemini ou OpenAI selon la clé disponible, applique les contraintes visuelles (16:9, photoréaliste, zéro texte/logo/watermark) à chaque prompt, et renvoie un JSON listant les fichiers générés. Vérifier que le nombre d'images reçues correspond bien aux prompts envoyés avant de continuer ; en cas d'échec sur une image, relancer uniquement celle-ci.
-- **Étape 3 — Traitement & Upload :**
-  1. Convertir chaque image brute en **WebP** optimisé (< 200 Ko) avec ImageMagick, en recadrant au centre sans déformation : **1600×900** pour la Featured Image, **1200×675** pour les images internes (ex. `convert brut.png -resize 1600x900^ -gravity center -extent 1600x900 -quality 82 nom-final.webp`).
+  Le script choisit automatiquement Gemini, OpenAI ou Pixabay selon la clé disponible (ou `--source` pour forcer), génère/télécharge chaque image, puis **applique systématiquement et sans exception, pour chaque image quelle que soit sa source**, le pipeline d'harmonisation Warm Minimalist (recadrage intelligent sans déformation, harmonisation des tons chauds/neutres beige · chêne clair · travertine, netteté, export WebP optimisé) et produit directement les fichiers finaux en **1600×900** (Featured Image) ou **1200×675** (images internes) — cette étape fait partie du script lui-même, elle ne peut pas être oubliée ni sautée. Vérifier que le nombre d'images reçues correspond bien aux prompts/requêtes envoyés avant de continuer ; en cas d'échec sur une image, relancer uniquement celle-ci.
+- **Étape 3 — Contrôle & Upload :**
+  1. Inspecter visuellement chaque image produite et **rejeter/relancer toute image contenant un texte, un logo ou un watermark visible** (seul contrôle que le script ne peut pas garantir lui-même pour les images Pixabay).
   2. Renommer chaque fichier en minuscules avec des tirets et des mots-clés descriptifs (jamais de nom générique type `image_123.png`).
   3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**. Le focus keyword doit apparaître dans l'Alt Text d'au moins une image (pas toutes).
   4. Uploader sur WordPress, insérer les images internes à leur emplacement prévu, et assigner la **Featured Image** à l'article.
@@ -83,5 +86,6 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - Réutilisation d'une image déjà enregistrée dans `media-log.json`, ou scène trop similaire à une image existante.
 - Champs Title, Alt Text, Caption ou Description laissés vides ou copiés à l'identique mot pour mot.
 - Oubli d'assigner l'auteure **Juliana Miller** ou la bonne catégorie.
-- Lancer `generate-images.js` sans avoir vérifié qu'une clé API (`GEMINI_API_KEY` ou `OPENAI_API_KEY`) est bien présente dans `.env`.
+- Lancer `generate-images.js` sans avoir vérifié qu'une clé API (`GEMINI_API_KEY`, `OPENAI_API_KEY` ou `PIXABAY_API_KEY`) est bien présente dans `.env`.
 - Enregistrer une image dans `media-log.json` sans son champ `prompt`.
+- Sauter ou contourner l'étape d'harmonisation/recadrage/export WebP du script, ou uploader une image Pixabay sans l'avoir contrôlée visuellement pour un texte/logo/watermark résiduel.
