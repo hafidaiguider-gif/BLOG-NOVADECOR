@@ -46,7 +46,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - **Étape 3 — Contrôle & Upload :**
   1. Inspecter visuellement chaque image produite et **rejeter/relancer toute image contenant un texte, un logo ou un watermark visible** (seul contrôle que le script ne peut pas garantir lui-même pour les images Pixabay).
   2. Renommer chaque fichier en minuscules avec des tirets et des mots-clés descriptifs (jamais de nom générique type `image_123.png`).
-  3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**. Le focus keyword doit apparaître dans l'Alt Text d'au moins une image (pas toutes).
+  3. Rédiger des métadonnées distinctes, naturelles et non répétitives (sans copier-coller identique ni keyword stuffing) pour les 4 champs : **Title**, **Alt Text**, **Caption** et **Description**. Le focus keyword doit apparaître dans l'Alt Text de la **Featured Image uniquement** ; les Alt Text des images internes restent descriptifs mais sans le focus keyword.
   4. Uploader sur WordPress, insérer les images internes à leur emplacement prévu, et assigner la **Featured Image** à l'article.
   5. Relire chaque média après upload pour vérifier que les 4 champs (Title, Alt, Caption, Description) sont bien enregistrés.
 - **Anti-répétition strict (`media-log.json`) :**
@@ -54,6 +54,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
   - Vérifier ce fichier avant chaque article pour garantir **zéro répétition d'image** d'un article ou d'une section à l'autre, et éviter aussi les scènes trop similaires entre elles.
   - Enregistrer une nouvelle entrée complète (y compris le champ `prompt` utilisé) pour chaque image générée et uploadée.
   - **Distinction Featured Image / 1ʳᵉ image interne :** au sein d'un même article, la 1ʳᵉ image interne ne doit jamais montrer la même scène, le même angle ou une composition quasi identique à la Featured Image. Les 5 images d'un article doivent chacune présenter un angle ou une scène visuellement distincte des 4 autres (pas seulement vis-à-vis des articles précédents).
+- **Compression WebP obligatoire :** le pipeline d'harmonisation (`scripts/generate-images.js`, fonction `harmonizeAndEncode`) encode systématiquement en `-define webp:method=6 -quality 75` (effort de compression maximal, qualité 75) plutôt qu'une qualité 85+ par défaut, pour garder chaque image légère et rapide à charger sans perte visible de netteté ni d'aspect warm minimalist. Ne jamais revenir à une qualité plus haute « pour plus de sécurité » : vérifier plutôt le poids final de chaque fichier (cible indicative : quelques dizaines de Ko, très en dessous de 200 Ko) et l'absence de défaut visuel avant upload.
 
 ## 4. Calendrier de publication (Mardi / Jeudi / Samedi)
 - Planifier les publications à raison de **3 jours par semaine**, selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
@@ -66,6 +67,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - Ne jamais installer de nouveaux plugins WordPress ni ajouter de scripts lourds ralentissant le site.
 - Ne modifier aucun média, page ou catégorie déjà finalisé sans instruction explicite.
 - **Statut/date lors d'une mise à jour partielle (`POST /wp-json/wp/v2/posts/<id>`) :** une mise à jour d'un article (contenu, tags, images...) dont la date de publication est dans le futur peut, dans de rares cas, faire basculer silencieusement le statut de `draft` vers `future` (programmé) même sans envoyer le champ `status`. Pour écarter ce risque, **toujours renvoyer explicitement `status` (et `date_gmt`) dans le même appel** dès qu'on modifie un article dont le statut doit rester `draft`, et vérifier le statut renvoyé par la réponse avant de continuer.
+- **Style des légendes d'image (`figcaption`) :** chaque bloc `wp:image` inséré doit porter, directement sur sa balise `<figcaption class="wp-element-caption">`, l'attribut `style="color:#3D2E24;opacity:1;filter:none;text-shadow:none;font-weight:400;"` (marron de la charte graphique, texte net, sans flou ni faible contraste, typographie claire/légère). **Pourquoi en inline plutôt que dans l'Additional CSS du thème :** cet identifiant WordPress (Application Password) donne un accès REST API complet mais pas d'accès à l'interface wp-admin / Customizer, où vit l'Additional CSS — ce style inline est donc le seul levier disponible pour appliquer la règle de façon fiable à chaque article. Si un accès admin complet devient disponible un jour, migrer cette règle vers une seule entrée `.wp-block-image figcaption` dans l'Additional CSS et retirer le style inline devient préférable (plus simple à maintenir), mais ce n'est pas la situation actuelle par défaut.
 
 ## 6. Rapport final (à chaque article)
 À la fin de chaque article, fournir un rapport complet comprenant :
@@ -93,3 +95,6 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - Sauter ou contourner l'étape d'harmonisation/recadrage/export WebP du script, ou uploader une image Pixabay sans l'avoir contrôlée visuellement pour un texte/logo/watermark résiduel.
 - 1ʳᵉ image interne identique ou visuellement trop proche de la Featured Image (même scène, même angle).
 - Mettre à jour un article programmé dans le futur sans renvoyer explicitement `status`/`date_gmt`, risquant un basculement silencieux de `draft` vers `future`.
+- Encoder une image WebP à une qualité élevée (> 75) « par défaut », produisant un fichier plus lourd que nécessaire sans gain visible de netteté.
+- Insérer un bloc `wp:image` dont le `<figcaption>` n'a pas le style inline `color:#3D2E24` (ou un style flou/faible contraste à la place).
+- Focus keyword présent dans l'Alt Text d'une image interne plutôt que de la Featured Image uniquement.
