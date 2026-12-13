@@ -3151,15 +3151,6 @@
       "prompt": "query:wall shelf hooks mug plant decor (Pixabay #2422322 by luntan6644), harmonized to warm minimalist palette; replaces wp_media_id 2109 (too visually similar to the Featured Image)"
     },
     {
-      "filename": "kitchen-hardware-featured.webp",
-      "topic": "gray shaker cabinets with consistent brass bar pulls",
-      "dimensions": "1600x900",
-      "wp_media_id": 2124,
-      "article": "warm-minimalist-kitchen-hardware",
-      "date_used": "2026-12-13",
-      "prompt": "query:kitchen cabinets brass hardware warm (Pixabay #8403197 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
-    },
-    {
       "filename": "kitchen-hardware-two-tone-pulls.webp",
       "topic": "brushed bar pulls on white and charcoal two-tone kitchen",
       "dimensions": "1200x675",
@@ -3212,15 +3203,6 @@
       "article": "warm-minimalist-kitchen-lighting",
       "date_used": "2026-12-13",
       "prompt": "query:kitchen pendant lamp wood island bright (Pixabay #1940174 by shadowfirearts), harmonized to warm minimalist palette, webp:method=6 quality=75"
-    },
-    {
-      "filename": "kitchen-lighting-under-cabinet-task.webp",
-      "topic": "under-cabinet task lighting over countertop",
-      "dimensions": "1200x675",
-      "wp_media_id": 2133,
-      "article": "warm-minimalist-kitchen-lighting",
-      "date_used": "2026-12-13",
-      "prompt": "query:under cabinet lighting kitchen countertop (Pixabay #8589981 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
     },
     {
       "filename": "kitchen-lighting-layered-daylight-pendants.webp",
@@ -3284,6 +3266,24 @@
       "article": "warm-minimalist-kitchen-island",
       "date_used": "2026-12-13",
       "prompt": "query:kitchen island prep sink built in (Pixabay #8260410 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-hardware-featured-v2.webp",
+      "topic": "cream raised-panel kitchen cabinets with wood pulls and wood countertop",
+      "dimensions": "1600x900",
+      "wp_media_id": 2146,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:cream shaker cabinets kitchen sunlight (Pixabay #8442907 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75; replaces wp_media_id 2124 (cool blue-gray cabinets, failed charte graphique review)"
+    },
+    {
+      "filename": "kitchen-lighting-under-cabinet-task-v2.webp",
+      "topic": "cream kitchen island with built-in shelving, soft pendant and recessed lighting",
+      "dimensions": "1200x675",
+      "wp_media_id": 2147,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:wood kitchen cabinet recessed light warm evening (Pixabay #8323957 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75; replaces wp_media_id 2133 (cool gray cabinets, failed charte graphique review)"
     }
   ]
 }
