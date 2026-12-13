@@ -235,7 +235,8 @@ function harmonizeAndEncode(rawPath, role) {
     "-colorize", "15%",
     "-brightness-contrast", "5x5",
     "-unsharp", "0x0.8",
-    "-quality", "85",
+    "-define", "webp:method=6", // maximum compression effort, meaningfully smaller files at no quality cost
+    "-quality", "75",
     outPath,
   ]);
   const buffer = fs.readFileSync(outPath);

@@ -3149,6 +3149,141 @@
       "article": "warm-minimalist-entryway",
       "date_used": "2026-12-13",
       "prompt": "query:wall shelf hooks mug plant decor (Pixabay #2422322 by luntan6644), harmonized to warm minimalist palette; replaces wp_media_id 2109 (too visually similar to the Featured Image)"
+    },
+    {
+      "filename": "kitchen-hardware-featured.webp",
+      "topic": "gray shaker cabinets with consistent brass bar pulls",
+      "dimensions": "1600x900",
+      "wp_media_id": 2124,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen cabinets brass hardware warm (Pixabay #8403197 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-hardware-two-tone-pulls.webp",
+      "topic": "brushed bar pulls on white and charcoal two-tone kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2125,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:shaker cabinet kitchen (Pixabay #2174593 by ErikaWittlieb), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-hardware-dark-pulls-wood.webp",
+      "topic": "dark bronze pulls on warm wood traditional kitchen",
+      "dimensions": "1200x675",
+      "wp_media_id": 2126,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen warm lighting dusk interior (Pixabay #2400367 by jessebridgewater), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-hardware-brass-faucet.webp",
+      "topic": "brass gooseneck faucet with leather counter stools",
+      "dimensions": "1200x675",
+      "wp_media_id": 2127,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen pendant lights island evening (Pixabay #5835289 by justinedgecreative), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-hardware-handleless-alternative.webp",
+      "topic": "bright white kitchen with handleless flush cabinet fronts",
+      "dimensions": "1200x675",
+      "wp_media_id": 2129,
+      "article": "warm-minimalist-kitchen-hardware",
+      "date_used": "2026-12-13",
+      "prompt": "query:white kitchen cabinet brass handle bright (Pixabay #1336160 by midascode), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-lighting-featured.webp",
+      "topic": "three brass pendant lights over white marble island",
+      "dimensions": "1600x900",
+      "wp_media_id": 2131,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen pendant lights island evening (Pixabay #3689917 by DokaRyan), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-lighting-lantern-pendants-island.webp",
+      "topic": "two lantern pendants over granite island",
+      "dimensions": "1200x675",
+      "wp_media_id": 2132,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen pendant lamp wood island bright (Pixabay #1940174 by shadowfirearts), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-lighting-under-cabinet-task.webp",
+      "topic": "under-cabinet task lighting over countertop",
+      "dimensions": "1200x675",
+      "wp_media_id": 2133,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:under cabinet lighting kitchen countertop (Pixabay #8589981 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-lighting-layered-daylight-pendants.webp",
+      "topic": "pendant lamps and natural daylight together, open shelving",
+      "dimensions": "1200x675",
+      "wp_media_id": 2134,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen window daylight bright interior (Pixabay #8004700 by VirgoStudio), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-lighting-bright-window-daylight.webp",
+      "topic": "bright daylight through large window onto wood floor and dining table",
+      "dimensions": "1200x675",
+      "wp_media_id": 2135,
+      "article": "warm-minimalist-kitchen-lighting",
+      "date_used": "2026-12-13",
+      "prompt": "query:shaker cabinet kitchen (Pixabay #2165756 by ClickerHappy), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-island-featured.webp",
+      "topic": "dark wood island with pale marble top, pendant lights, bright open kitchen",
+      "dimensions": "1600x900",
+      "wp_media_id": 2137,
+      "article": "warm-minimalist-kitchen-island",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen island dark cabinetry wood (Pixabay #10488108 by safary248), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-island-contrast-tone-anchor.webp",
+      "topic": "wood-tone island with brass legs against white perimeter",
+      "dimensions": "1200x675",
+      "wp_media_id": 2138,
+      "article": "warm-minimalist-kitchen-island",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen island prep sink built in (Pixabay #5669680 by rdsremovalanalytic), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-island-clearance-space.webp",
+      "topic": "dark cabinetry kitchen wide view showing clearance around island",
+      "dimensions": "1200x675",
+      "wp_media_id": 2139,
+      "article": "warm-minimalist-kitchen-island",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen island dark cabinetry wood (Pixabay #3564506 by AddiGibson), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-island-matching-counter-stools.webp",
+      "topic": "four matching wood and metal counter stools at light wood island",
+      "dimensions": "1200x675",
+      "wp_media_id": 2140,
+      "article": "warm-minimalist-kitchen-island",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen island counter stools leather (Pixabay #9071383 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
+    },
+    {
+      "filename": "kitchen-island-built-in-sink.webp",
+      "topic": "built-in stainless sink in white kitchen island",
+      "dimensions": "1200x675",
+      "wp_media_id": 2141,
+      "article": "warm-minimalist-kitchen-island",
+      "date_used": "2026-12-13",
+      "prompt": "query:kitchen island prep sink built in (Pixabay #8260410 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75"
     }
   ]
 }
