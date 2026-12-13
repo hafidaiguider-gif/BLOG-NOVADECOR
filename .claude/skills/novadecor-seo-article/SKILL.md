@@ -53,6 +53,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
   - Maintenir et consulter `.claude/skills/novadecor-seo-article/media-log.json` (structure : `{"images": [{"filename": "", "topic": "", "dimensions": "", "wp_media_id": null, "article": "", "date_used": "", "prompt": ""}]}`).
   - Vérifier ce fichier avant chaque article pour garantir **zéro répétition d'image** d'un article ou d'une section à l'autre, et éviter aussi les scènes trop similaires entre elles.
   - Enregistrer une nouvelle entrée complète (y compris le champ `prompt` utilisé) pour chaque image générée et uploadée.
+  - **Distinction Featured Image / 1ʳᵉ image interne :** au sein d'un même article, la 1ʳᵉ image interne ne doit jamais montrer la même scène, le même angle ou une composition quasi identique à la Featured Image. Les 5 images d'un article doivent chacune présenter un angle ou une scène visuellement distincte des 4 autres (pas seulement vis-à-vis des articles précédents).
 
 ## 4. Calendrier de publication (Mardi / Jeudi / Samedi)
 - Planifier les publications à raison de **3 jours par semaine**, selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
@@ -64,6 +65,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 ## 5. Contraintes techniques WordPress
 - Ne jamais installer de nouveaux plugins WordPress ni ajouter de scripts lourds ralentissant le site.
 - Ne modifier aucun média, page ou catégorie déjà finalisé sans instruction explicite.
+- **Statut/date lors d'une mise à jour partielle (`POST /wp-json/wp/v2/posts/<id>`) :** une mise à jour d'un article (contenu, tags, images...) dont la date de publication est dans le futur peut, dans de rares cas, faire basculer silencieusement le statut de `draft` vers `future` (programmé) même sans envoyer le champ `status`. Pour écarter ce risque, **toujours renvoyer explicitement `status` (et `date_gmt`) dans le même appel** dès qu'on modifie un article dont le statut doit rester `draft`, et vérifier le statut renvoyé par la réponse avant de continuer.
 
 ## 6. Rapport final (à chaque article)
 À la fin de chaque article, fournir un rapport complet comprenant :
@@ -89,3 +91,5 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - Lancer `generate-images.js` sans avoir vérifié qu'une clé API (`GEMINI_API_KEY`, `OPENAI_API_KEY` ou `PIXABAY_API_KEY`) est bien présente dans `.env`.
 - Enregistrer une image dans `media-log.json` sans son champ `prompt`.
 - Sauter ou contourner l'étape d'harmonisation/recadrage/export WebP du script, ou uploader une image Pixabay sans l'avoir contrôlée visuellement pour un texte/logo/watermark résiduel.
+- 1ʳᵉ image interne identique ou visuellement trop proche de la Featured Image (même scène, même angle).
+- Mettre à jour un article programmé dans le futur sans renvoyer explicitement `status`/`date_gmt`, risquant un basculement silencieux de `draft` vers `future`.

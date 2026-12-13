@@ -3115,15 +3115,6 @@
       "prompt": "query:entryway console table mirror neutral (Pixabay #10443602 by FREEDOM_Ai_Studio), harmonized to warm minimalist palette"
     },
     {
-      "filename": "wall-console-detail.webp",
-      "topic": "entryway bench and woven basket beside mirrored wardrobe doors",
-      "dimensions": "1200x675",
-      "wp_media_id": 2109,
-      "article": "warm-minimalist-entryway",
-      "date_used": "2026-12-10",
-      "prompt": "query:entryway bench wood wall minimalist (Pixabay #8428460 by 23555986), harmonized to warm minimalist palette"
-    },
-    {
       "filename": "console-styling-detail.webp",
       "topic": "entryway hallway with round mirror, slim console, and small bench",
       "dimensions": "1200x675",
@@ -3149,6 +3140,15 @@
       "article": "warm-minimalist-entryway",
       "date_used": "2026-12-10",
       "prompt": "query:entryway hallway mirror cabinet (Pixabay #8896571 by 23555986), harmonized to warm minimalist palette"
+    },
+    {
+      "filename": "entry-shelf-hooks-detail.webp",
+      "topic": "small wood wall shelf with hooks, hanging mug, potted succulent",
+      "dimensions": "1200x675",
+      "wp_media_id": 2114,
+      "article": "warm-minimalist-entryway",
+      "date_used": "2026-12-13",
+      "prompt": "query:wall shelf hooks mug plant decor (Pixabay #2422322 by luntan6644), harmonized to warm minimalist palette; replaces wp_media_id 2109 (too visually similar to the Featured Image)"
     }
   ]
 }
