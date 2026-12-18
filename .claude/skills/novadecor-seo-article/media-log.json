@@ -3284,6 +3284,96 @@
       "article": "warm-minimalist-kitchen-lighting",
       "date_used": "2026-12-13",
       "prompt": "query:wood kitchen cabinet recessed light warm evening (Pixabay #8323957 by 23555986), harmonized to warm minimalist palette, webp:method=6 quality=75; replaces wp_media_id 2133 (cool gray cabinets, failed charte graphique review)"
+    },
+    {
+      "filename": "warm-minimalist-living-room-card.webp",
+      "topic": "homepage category card (living-room-front): Warm minimalist living room with a textured beige stone fireplace, light oak coffee table, and linen sofa",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2154,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #10509572 by AberrantRealities, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-living-room-card-flip.webp",
+      "topic": "homepage category card (living-room-flip): Bright living room with light oak hardwood floor, beige corduroy sofas, and a sculptural wall mirror",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2155,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #6893089 by 23555986, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-bedroom-card.webp",
+      "topic": "homepage category card (bedroom-front): Warm minimalist bedroom with a slatted light oak headboard, linen bedding, and a large sunlit window",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2156,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #10509569 by AberrantRealities, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-bedroom-card-flip.webp",
+      "topic": "homepage category card (bedroom-flip): Bedroom corner with a built-in light oak desk, woven throw blanket, and a window overlooking trees",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2157,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #10509559 by AberrantRealities, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-kitchen-card.webp",
+      "topic": "homepage category card (kitchen-front): Warm minimalist kitchen with white cabinets, brass hardware, open wood shelving, and natural light",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2158,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #9288111 by lilitile, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-kitchen-card-flip.webp",
+      "topic": "homepage category card (kitchen-flip): Three light oak counter stools lined up at a white kitchen island counter",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2159,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #8323938 by 23555986, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-bathroom-card.webp",
+      "topic": "homepage category card (bathroom-front): Warm minimalist bathroom with a freestanding soaking tub and a beige stone accent wall",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2160,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #3150293 by jeanvdmeulen, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-bathroom-card-flip.webp",
+      "topic": "homepage category card (bathroom-flip): Bathroom shower detail with a warm beige towel and a light wood stool",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2161,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #8539117 by 23555986, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-outdoor-patio-card.webp",
+      "topic": "homepage category card (outdoor-front): Warm minimalist patio with beige tile flooring, a light wood tray table, and linen cushions",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2162,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #1478497 by 2814052, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-outdoor-patio-card-flip.webp",
+      "topic": "homepage category card (outdoor-flip): Outdoor dining table and chairs with a market umbrella on a wood deck",
+      "dimensions": "1080x1350",
+      "wp_media_id": 2163,
+      "article": "homepage-category-cards",
+      "date_used": "2026-12-18",
+      "prompt": "Pixabay #451405 by peperompe, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
     }
   ]
 }
