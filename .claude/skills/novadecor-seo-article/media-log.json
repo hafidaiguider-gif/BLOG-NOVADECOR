@@ -3419,6 +3419,60 @@
       "article": "homepage-7section-rebuild",
       "date_used": "2026-12-19",
       "prompt": "Pixabay #2650994 by Hencyx, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1600x900 (16:9)"
+    },
+    {
+      "filename": "warm-minimalist-kitchen-countertops-card.webp",
+      "topic": "homepage Latest-From-Blog card (countertops post, replaces dup of Kitchen sub-category thumbnail): warm minimalist marble countertop with full-height backsplash",
+      "dimensions": "1600x900",
+      "wp_media_id": 2177,
+      "article": "homepage-latest-posts-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #1686335 by mynemesis2011, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1600x900 (16:9)"
+    },
+    {
+      "filename": "warm-minimalist-kitchen-blueprint-card.webp",
+      "topic": "homepage Latest-From-Blog card (kitchen blueprint post, replaces dup of Kitchen sub-category thumbnail): warm minimalist kitchen with wood island and herringbone floor",
+      "dimensions": "1600x900",
+      "wp_media_id": 2178,
+      "article": "homepage-latest-posts-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #8589966 by 23555986, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1600x900 (16:9)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-color-palette.webp",
+      "topic": "homepage Brand Pillars accent image (Warm Minimalist Philosophy): warm earthy paint tubes and brush on wood table",
+      "dimensions": "480x480",
+      "wp_media_id": 2179,
+      "article": "homepage-pillars-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #2940513 by Ylanite, harmonized to warm minimalist palette, webp:method=6 quality=78, cropped 480x480 (1:1)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-wood-joinery.webp",
+      "topic": "homepage Brand Pillars accent image (Curated, Not Cluttered): close-up natural wood drawer joinery detail",
+      "dimensions": "480x480",
+      "wp_media_id": 2180,
+      "article": "homepage-pillars-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #791936 by olkbp, harmonized to warm minimalist palette, webp:method=6 quality=78, cropped 480x480 (1:1)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-linen-texture.webp",
+      "topic": "homepage Brand Pillars accent image (Real Budgets, Real US Homes): natural beige linen fabric texture macro",
+      "dimensions": "480x480",
+      "wp_media_id": 2181,
+      "article": "homepage-pillars-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #546877 by Humusak, harmonized to warm minimalist palette, webp:method=6 quality=78, cropped 480x480 (1:1)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-light-shadow.webp",
+      "topic": "homepage Brand Pillars accent image (Natural Materials First): warm natural light and shadow across a stacked stone wall",
+      "dimensions": "480x480",
+      "wp_media_id": 2182,
+      "article": "homepage-pillars-v2",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #333949 by martaposemuckel, harmonized to warm minimalist palette, webp:method=6 quality=78, cropped 480x480 (1:1)"
     }
   ]
 }
