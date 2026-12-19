@@ -3473,6 +3473,15 @@
       "article": "homepage-pillars-v2",
       "date_used": "2026-12-19",
       "prompt": "Pixabay #333949 by martaposemuckel, harmonized to warm minimalist palette, webp:method=6 quality=78, cropped 480x480 (1:1)"
+    },
+    {
+      "filename": "warm-minimalist-room-makeover-teaser-banner-crisp.webp",
+      "topic": "homepage Section 4 teaser banner (replaces the softer/upscaled original): bright warm minimalist living room with gray sofa, potted plant, and wood floor, reprocessed at native resolution for sharpness",
+      "dimensions": "1280x720",
+      "wp_media_id": 2185,
+      "article": "homepage-banner-crisp-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Same Pixabay #2650994 by Hencyx source as wp_media_id 2173, reprocessed at native 1280x720 (no upscale) with lighter colorize (6% vs 15%) and stronger unsharp mask for a crisp, non-blurry render; wp_media_id 2173 retired from the page"
     }
   ]
 }
