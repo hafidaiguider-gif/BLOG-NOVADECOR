@@ -866,7 +866,7 @@
     },
     {
       "filename": "Sans-titre-Presentation-6.webp",
-      "topic": "Sans titre (Pr\u00e9sentation) (6)",
+      "topic": "Sans titre (Présentation) (6)",
       "dimensions": "1920x1080",
       "wp_media_id": 1066,
       "article": "",
@@ -2270,7 +2270,7 @@
     },
     {
       "filename": "Oatmeal-Boucle-Statement-Sofa-Anchoring-a-Warm-Minimalist-Living-Room-scaled.webp",
-      "topic": "Oatmeal Boucl\u00e9 Statement Sofa Anchoring a Warm Minimalist Living Room",
+      "topic": "Oatmeal Bouclé Statement Sofa Anchoring a Warm Minimalist Living Room",
       "dimensions": "2560x1429",
       "wp_media_id": 1810,
       "article": "",
@@ -2288,7 +2288,7 @@
     },
     {
       "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up.webp",
-      "topic": "Deep Terracotta Wool Boucl\u00e9 Sofa Fabric Texture Close-Up",
+      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up",
       "dimensions": "1200x675",
       "wp_media_id": 1815,
       "article": "",
@@ -2297,7 +2297,7 @@
     },
     {
       "filename": "Deep-Terracotta-Wool-Boucle-Sofa-Fabric-Texture-Close-Up-2.webp",
-      "topic": "Deep Terracotta Wool Boucl\u00e9 Sofa Fabric Texture Close-Up (2)",
+      "topic": "Deep Terracotta Wool Bouclé Sofa Fabric Texture Close-Up (2)",
       "dimensions": "1200x675",
       "wp_media_id": 1817,
       "article": "",
@@ -2306,7 +2306,7 @@
     },
     {
       "filename": "Quiet-Warm-Minimalist-Reading-Corner-with-Boucle-Armchair-and-Side-Table.webp",
-      "topic": "Quiet Warm Minimalist Reading Corner with Boucl\u00e9 Armchair and Side Table",
+      "topic": "Quiet Warm Minimalist Reading Corner with Bouclé Armchair and Side Table",
       "dimensions": "1200x675",
       "wp_media_id": 1819,
       "article": "",
@@ -2836,8 +2836,8 @@
       "prompt": ""
     },
     {
-      "filename": "Warm-Minimalist-Kitchen-Banner-\u2014-Taupe-Cabinets-and-Central-Island.webp",
-      "topic": "Warm Minimalist Kitchen Banner \u2014 Taupe Cabinets and Central Island",
+      "filename": "Warm-Minimalist-Kitchen-Banner-—-Taupe-Cabinets-and-Central-Island.webp",
+      "topic": "Warm Minimalist Kitchen Banner — Taupe Cabinets and Central Island",
       "dimensions": "1980x850",
       "wp_media_id": 2029,
       "article": "",
@@ -3374,6 +3374,51 @@
       "article": "homepage-category-cards",
       "date_used": "2026-12-18",
       "prompt": "Pixabay #451405 by peperompe, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1080x1350 (4:5)"
+    },
+    {
+      "filename": "warm-minimalist-bedroom-hero.webp",
+      "topic": "homepage hero carousel (bedroom): warm minimalist bedroom with light oak furniture and soft neutral linens",
+      "dimensions": "1000x1500",
+      "wp_media_id": 2169,
+      "article": "homepage-7section-rebuild",
+      "date_used": "2026-12-19",
+      "prompt": "Converted from pre-existing raw PNG hero asset (bedroom-1.png) to optimized WebP, no re-grading, webp:method=6 quality=80"
+    },
+    {
+      "filename": "warm-minimalist-living-space-hero.webp",
+      "topic": "homepage hero carousel (living space): warm minimalist living space with natural textures and soft daylight",
+      "dimensions": "1000x1500",
+      "wp_media_id": 2170,
+      "article": "homepage-7section-rebuild",
+      "date_used": "2026-12-19",
+      "prompt": "Converted from pre-existing raw PNG hero asset (Design-sans-titre.png) to optimized WebP, no re-grading, webp:method=6 quality=80"
+    },
+    {
+      "filename": "warm-minimalist-bathroom-hero.webp",
+      "topic": "homepage hero carousel (bathroom): warm minimalist bathroom with soft neutral tile and natural light",
+      "dimensions": "1000x1500",
+      "wp_media_id": 2171,
+      "article": "homepage-7section-rebuild",
+      "date_used": "2026-12-19",
+      "prompt": "Converted from pre-existing raw PNG hero asset (bathroom.png) to optimized WebP, no re-grading, webp:method=6 quality=80"
+    },
+    {
+      "filename": "warm-minimalist-kitchen-hero.webp",
+      "topic": "homepage hero carousel (kitchen): warm minimalist kitchen with light cabinetry and natural wood accents",
+      "dimensions": "1000x1500",
+      "wp_media_id": 2172,
+      "article": "homepage-7section-rebuild",
+      "date_used": "2026-12-19",
+      "prompt": "Converted from pre-existing raw PNG hero asset (kitchen.png) to optimized WebP, no re-grading, webp:method=6 quality=80"
+    },
+    {
+      "filename": "warm-minimalist-room-makeover-teaser-banner.webp",
+      "topic": "homepage Section 4 teaser banner: bright warm minimalist living room with neutral sofa and natural plants, linking to Room Makeover hub",
+      "dimensions": "1600x900",
+      "wp_media_id": 2173,
+      "article": "homepage-7section-rebuild",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #2650994 by Hencyx, harmonized to warm minimalist palette, webp:method=6 quality=75, cropped 1600x900 (16:9)"
     }
   ]
 }
