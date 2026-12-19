@@ -3482,6 +3482,51 @@
       "article": "homepage-banner-crisp-v3",
       "date_used": "2026-12-19",
       "prompt": "Same Pixabay #2650994 by Hencyx source as wp_media_id 2173, reprocessed at native 1280x720 (no upscale) with lighter colorize (6% vs 15%) and stronger unsharp mask for a crisp, non-blurry render; wp_media_id 2173 retired from the page"
+    },
+    {
+      "filename": "warm-minimalist-pillar-moodboard-v2.webp",
+      "topic": "homepage Brand Pillars accent image (Warm Minimalist Philosophy, v2 replacement): terracotta clay vases of varying warm cream/brown tones on sunlit stone steps",
+      "dimensions": "640x640",
+      "wp_media_id": 2191,
+      "article": "homepage-pillars-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #64978 by Hans, harmonized to warm minimalist palette (light colorize, no grey), webp:method=6 quality=80, cropped 640x640 (1:1); replaces wp_media_id 2179 (paint tubes, off-palette/blurry)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-woodjoinery-v2.webp",
+      "topic": "homepage Brand Pillars accent image (Curated, Not Cluttered, v2 replacement): close-up warm brown wood dovetail joint detail",
+      "dimensions": "640x640",
+      "wp_media_id": 2192,
+      "article": "homepage-pillars-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #478072 by Antranias, harmonized to warm minimalist palette, webp:method=6 quality=80, cropped 640x640 (1:1); replaces wp_media_id 2180 (blurry white drawer)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-linen-v2.webp",
+      "topic": "homepage Brand Pillars accent image (Real Budgets, Real US Homes, v2 replacement): warm oatmeal beige woven linen texture macro",
+      "dimensions": "640x640",
+      "wp_media_id": 2193,
+      "article": "homepage-pillars-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #2918844 by virin000, harmonized to warm minimalist palette (no grey), webp:method=6 quality=80, cropped 640x640 (1:1); replaces wp_media_id 2181 (grey fabric)"
+    },
+    {
+      "filename": "warm-minimalist-pillar-sunlightshadow-v2.webp",
+      "topic": "homepage Brand Pillars accent image (Natural Materials First, v2 replacement): golden sunlight and shadow across warm sandstone colonnade columns",
+      "dimensions": "640x640",
+      "wp_media_id": 2194,
+      "article": "homepage-pillars-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #3224777 by haraldmk, cropped tight to sandstone columns to exclude grey pavement/background, harmonized to warm minimalist palette, webp:method=6 quality=80, 640x640 (1:1); replaces wp_media_id 2182 (harsh grey stone)"
+    },
+    {
+      "filename": "warm-minimalist-room-makeover-banner-v2.webp",
+      "topic": "homepage Section 4 teaser banner (v2 replacement): warm cozy living room with tan sectional sofa, dark wood built-in bookshelf, amber lamp light, zero grey",
+      "dimensions": "1280x720",
+      "wp_media_id": 2195,
+      "article": "homepage-banner-v3",
+      "date_used": "2026-12-19",
+      "prompt": "Pixabay #1961070 by bedrck, harmonized to warm minimalist palette, native 1280x720 (no upscale), webp:method=6 quality=82; replaces wp_media_id 2185 (grey sofa/rug, off-palette)"
     }
   ]
 }
