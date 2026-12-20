@@ -35,7 +35,16 @@ Tu es l'assistant éditorial et technique de **novadecorusa.com**. Applique rigo
   - Inclure **au moins 1 lien externe** fiable avec `target="_blank" rel="noopener"`.
   - Terminer par une section **FAQ** de 3 à 5 questions structurées, avec le bloc FAQ de Rank Math (schema), sans ajouter de nouveau plugin.
 
-## 3. Workflow & Règles strictes pour les Images (100 % autonome, WebP, Zéro Texte, Zéro Répétition)
+## 3. SEO Rank Math (Obligatoire à chaque article)
+Ces règles sont strictes et s'appliquent automatiquement à chaque nouvel article rédigé ou publié. En cas de divergence avec les chiffres de la section 2 ci-dessus, **ces valeurs-ci font foi** (plus strictes).
+- **Title (`rank_math_title`) :** <= 55 caractères (<= 560 px estimés), clair et sans « & » (toujours écrire « and »).
+- **Meta Description (`rank_math_description`) :** entre 125 et 145 caractères (<= 880 px estimés), engageante pour un public US, sans « & ».
+- **Focus Keyword (`rank_math_focus_keyword`) :** unique par article — avant de le définir, vérifier qu'il ne fait pas doublon ou cannibalisation avec un mot-clé déjà utilisé sur la Homepage (ID 787), Room Makeover (ID 1698) ou un autre article publié.
+- **Permalien (slug) :** ne jamais modifier le permalien d'une page ou d'un article déjà publié/indexé sans l'accord explicite de l'utilisateur (risque de 404).
+- **Encodage :** zéro double-encodage HTML (`&amp;amp;`) — vérifier le HTML rendu (balise `<title>` et meta description) après chaque publication/mise à jour.
+- **Sécurité :** ne jamais toucher au brouillon **#1197** ni au CSS/design global du site sans validation explicite préalable de l'utilisateur.
+
+## 4. Workflow & Règles strictes pour les Images (100 % autonome, WebP, Zéro Texte, Zéro Répétition)
 Ce workflow est entièrement autonome : les images ne sont plus générées ni envoyées manuellement par l'utilisateur. Le skill les récupère/génère lui-même via API, les traite et les met en ligne de bout en bout.
 
 - **Étape 0 — Vérification de la clé API :** Avant toute génération, vérifier dans `.env`, dans cet ordre de priorité : `GEMINI_API_KEY` (modèle `gemini-2.5-flash-image`, « Nano Banana »), puis `OPENAI_API_KEY` (modèle `gpt-image-1`), puis `PIXABAY_API_KEY` (photos stock réelles via l'API Pixabay). **Si aucune des trois clés n'est présente, s'arrêter et demander à l'utilisateur d'en ajouter une dans `.env` avant de continuer** — ne jamais revenir silencieusement à un envoi manuel d'images.
@@ -65,14 +74,14 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
   - **Distinction Featured Image / 1ʳᵉ image interne :** au sein d'un même article, la 1ʳᵉ image interne ne doit jamais montrer la même scène, le même angle ou une composition quasi identique à la Featured Image. Les 5 images d'un article doivent chacune présenter un angle ou une scène visuellement distincte des 4 autres (pas seulement vis-à-vis des articles précédents).
 - **Compression WebP obligatoire :** le pipeline d'harmonisation (`scripts/generate-images.js`, fonction `harmonizeAndEncode`) encode systématiquement en `-define webp:method=6 -quality 75` (effort de compression maximal, qualité 75) plutôt qu'une qualité 85+ par défaut, pour garder chaque image légère et rapide à charger sans perte visible de netteté ni d'aspect warm minimalist. Ne jamais revenir à une qualité plus haute « pour plus de sécurité » : vérifier plutôt le poids final de chaque fichier (cible indicative : quelques dizaines de Ko, très en dessous de 200 Ko) et l'absence de défaut visuel avant upload.
 
-## 4. Calendrier de publication (Mardi / Jeudi / Samedi)
+## 5. Calendrier de publication (Mardi / Jeudi / Samedi)
 - Planifier les publications à raison de **3 jours par semaine**, selon la cadence fixe : **Mardi, Jeudi et Samedi** (alignée sur l'audience US).
 - Calculer automatiquement les dates à partir de la date de début fournie, en respectant strictement l'ordre Mardi / Jeudi / Samedi. Si la date de début fournie n'est pas elle-même un Mardi, Jeudi ou Samedi, commencer au prochain de ces jours.
 - Heure de publication : 8:00 AM heure de New York (`America/New_York`) ; vérifier le fuseau horaire configuré dans WordPress et convertir si besoin (heure d'été/hiver US).
 - Statut : toujours **Brouillon**, avec la date/heure calculée déjà enregistrée sur l'article. Ne jamais publier ni planifier (statut programmé) soi-même.
 - Vérifier les articles déjà planifiés avant de choisir une date, pour ne jamais placer deux articles le même jour.
 
-## 5. Contraintes techniques WordPress
+## 6. Contraintes techniques WordPress
 - Ne jamais installer de nouveaux plugins WordPress ni ajouter de scripts lourds ralentissant le site.
 - Ne modifier aucun média, page ou catégorie déjà finalisé sans instruction explicite.
 - **Statut/date : basculement spontané `draft` → `future` (confirmé récurrent sur ce site) :** un brouillon dont la date est désormais passée peut basculer silencieusement en `future` avec une toute nouvelle date, **même sans aucune écriture de ma part** depuis la dernière vérification (confirmé à plusieurs reprises, y compris plusieurs heures après la dernière modification). Ce site expose des namespaces REST `mwai` (AI Engine) et plusieurs `hostinger-*` avec leurs propres endpoints de cron ; l'origine exacte n'est pas confirmée mais le correctif opérationnel l'est : **vérifier par un GET le statut/la date de tout brouillon concerné en DÉBUT de chaque session de travail dessus (pas seulement après une écriture)**, toujours renvoyer explicitement `status` et `date_gmt` lors de toute mise à jour (`POST /wp-json/wp/v2/posts/<id>`), **PUIS relire par un GET séparé juste après** pour confirmer, et corriger immédiatement (`{"status":"draft","date_gmt":"<date d'origine>"}`) si un écart est constaté — avant de considérer la tâche terminée.
@@ -89,7 +98,7 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
     }
     ```
 
-## 6. Rapport final (à chaque article)
+## 7. Rapport final (à chaque article)
 À la fin de chaque article, fournir un rapport complet comprenant :
 - Le lien du brouillon et la date de publication prévue.
 - Le score de la checklist SEO interne, avec le détail ✅/❌ par critère.
@@ -99,8 +108,9 @@ Ce workflow est entièrement autonome : les images ne sont plus générées ni e
 - Une vérification point par point de la section « Erreurs à ne jamais répéter » ci-dessous.
 - Si une nouvelle erreur est signalée, proposer de l'ajouter à cette liste.
 
-## 7. Erreurs à ne jamais répéter
-- SEO Title >= 60 caractères ou Meta Description >= 160 caractères.
+## 8. Erreurs à ne jamais répéter
+- SEO Title > 55 caractères, Meta Description hors de la fourchette 125–145 caractères, ou présence du caractère « & » dans l'un des deux (voir section 3).
+- Focus keyword identique ou quasi-identique (cannibalisation) à celui d'une autre page/article déjà publié, sans vérification préalable.
 - Focus keyword absent du SEO Title, du slug, des 100 premiers mots ou d'un `H2`.
 - Densité du mot-clé supérieure à 1,5 % (keyword stuffing).
 - Liens internes cassés (404) ou pointant vers des brouillons.
