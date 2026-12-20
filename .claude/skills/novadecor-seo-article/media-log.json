@@ -3527,6 +3527,168 @@
       "article": "homepage-banner-v3",
       "date_used": "2026-12-19",
       "prompt": "Pixabay #1961070 by bedrck, harmonized to warm minimalist palette, native 1280x720 (no upscale), webp:method=6 quality=82; replaces wp_media_id 2185 (grey sofa/rug, off-palette)"
+    },
+    {
+      "filename": "warm-minimalist-linen-curtains-bedroom.webp",
+      "topic": "Featured: linen curtains drifting in natural light, bedroom setting",
+      "dimensions": "1600x900",
+      "wp_media_id": 2205,
+      "article": "linen-texture-decor",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #8004697 by VirgoStudio, harmonized to warm minimalist palette, webp method=6 quality=75, 1600x900"
+    },
+    {
+      "filename": "linen-weave-texture-macro-closeup.webp",
+      "topic": "Internal: macro close-up of woven linen fabric texture",
+      "dimensions": "1200x675",
+      "wp_media_id": 2206,
+      "article": "linen-texture-decor",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2607340 by spectagal, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "folded-linen-bedding-stack-sunlight.webp",
+      "topic": "Internal: folded linen bedding stack in natural sunlight",
+      "dimensions": "1200x675",
+      "wp_media_id": 2207,
+      "article": "linen-texture-decor",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #10602169 by SaMaDa_, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "linen-tablecloth-napkin-still-life.webp",
+      "topic": "Internal: linen tablecloth and napkins styled on a wood table",
+      "dimensions": "1200x675",
+      "wp_media_id": 2209,
+      "article": "linen-texture-decor",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #1835430 (Pexels contributor), harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalist-living-room-lighting-featured.webp",
+      "topic": "Featured: clean warm beige minimalist living room corner, neutral sofa and round black coffee table",
+      "dimensions": "1600x900",
+      "wp_media_id": 2210,
+      "article": "warm-minimalist-living-room-lighting",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #9053405 by 23555986, harmonized to warm minimalist palette, webp method=6 quality=75, 1600x900"
+    },
+    {
+      "filename": "warm-minimalist-living-room-console-lamp-ambient.webp",
+      "topic": "Internal: cream living room with built-in shelving and a floor lamp giving ambient glow",
+      "dimensions": "1200x675",
+      "wp_media_id": 2211,
+      "article": "warm-minimalist-living-room-lighting",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #1622401 by leemelina08, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalist-living-room-bulb-closeup.webp",
+      "topic": "Internal: close-up of a warm 2700K bulb glowing inside a woven tan lampshade",
+      "dimensions": "1200x675",
+      "wp_media_id": 2212,
+      "article": "warm-minimalist-living-room-lighting",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2692214 by mmasrur12, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalist-living-room-lamp-book.webp",
+      "topic": "Internal: woven table lamp lit beside an open book on a wood table at night",
+      "dimensions": "1200x675",
+      "wp_media_id": 2213,
+      "article": "warm-minimalist-living-room-lighting",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #465350 by stevepb, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "cozy-reading-corner-armchair-evening.webp",
+      "topic": "Internal: sage green armchair with cream chunky knit throw beside a warm lit lamp and bookshelf, evening",
+      "dimensions": "1200x675",
+      "wp_media_id": 2229,
+      "article": "warm-minimalist-living-room-lighting",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #10508193 by SFX_MUSIC_AND_PHOTOS, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675; replaces wp_media_id 2214 (duplicate of Pixabay #2985636 also used on warm-minimalism-mistakes, deleted)"
+    },
+    {
+      "filename": "warm-minimalism-mistakes-featured-styled-living-room.webp",
+      "topic": "Featured: boho-neutral beige living room styled correctly, no mistakes visible",
+      "dimensions": "1600x900",
+      "wp_media_id": 2217,
+      "article": "warm-minimalism-mistakes",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #10508187 by SFX_MUSIC_AND_PHOTOS, harmonized to warm minimalist palette, webp method=6 quality=75, 1600x900"
+    },
+    {
+      "filename": "warm-minimalism-mistakes-stark-gray-contrast.webp",
+      "topic": "Internal: cold gray and chrome overcorrection mistake example",
+      "dimensions": "1200x675",
+      "wp_media_id": 2220,
+      "article": "warm-minimalism-mistakes",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2155376 by ErikaWittlieb, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalism-mistakes-matching-vases-shelf.webp",
+      "topic": "Internal: repetitive matching-vase shelf illustrating clutter disguised as styling",
+      "dimensions": "1200x675",
+      "wp_media_id": 2218,
+      "article": "warm-minimalism-mistakes",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #3533317 by bluebudgie, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalism-mistakes-mismatched-wood-tones.webp",
+      "topic": "Internal: four clashing wood tones and finishes mistake example",
+      "dimensions": "1200x675",
+      "wp_media_id": 2219,
+      "article": "warm-minimalism-mistakes",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2732939 by ClickerHappy, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "warm-minimalism-mistakes-layered-cozy-fix.webp",
+      "topic": "Internal: correctly layered single-corner warmth, the fix example",
+      "dimensions": "1200x675",
+      "wp_media_id": 2221,
+      "article": "warm-minimalism-mistakes",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2985636 by janbrokes, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "black-accent-vase-plaster-shelf.webp",
+      "topic": "Featured: black and white striped ceramic vase and warm amber pendant light on a light wood shelf against beige plaster",
+      "dimensions": "1600x900",
+      "wp_media_id": 2230,
+      "article": "black-accents-warm-minimalist-palette",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2867732 by RaniRamli, harmonized to warm minimalist palette, webp method=6 quality=75, 1600x900; replaces wp_media_id 2223 (duplicate of Pixabay #9053405 also used on warm-minimalist-living-room-lighting, deleted)"
+    },
+    {
+      "filename": "black-knob-warm-wood-shutter-cabinet.webp",
+      "topic": "Internal: close-up of matte black cabinet hardware on light wood",
+      "dimensions": "1200x675",
+      "wp_media_id": 2224,
+      "article": "black-accents-warm-minimalist-palette",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #3199687 by steve_a_johnson, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "black-pendant-light-warm-wood-beam.webp",
+      "topic": "Internal: black pendant light fixture against a warm wood beam",
+      "dimensions": "1200x675",
+      "wp_media_id": 2225,
+      "article": "black-accents-warm-minimalist-palette",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #2605182 by StockSnap, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
+    },
+    {
+      "filename": "black-arc-floor-lamp-warm-living-room.webp",
+      "topic": "Internal: black arc floor lamp in an otherwise warm neutral living room",
+      "dimensions": "1200x675",
+      "wp_media_id": 2226,
+      "article": "black-accents-warm-minimalist-palette",
+      "date_used": "2026-12-20",
+      "prompt": "Pixabay #10489646 by Aniklo, harmonized to warm minimalist palette, webp method=6 quality=75, 1200x675"
     }
   ]
 }
